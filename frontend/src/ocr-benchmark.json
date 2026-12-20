@@ -1,0 +1,15 @@
+{
+  "seed": 20261220,
+  "documents": 24,
+  "field_count": 72,
+  "correct": 72,
+  "accuracy_percent": 100.0,
+  "scores_by_field": {
+    "utr": 24,
+    "amount": 24,
+    "document_id": 24
+  },
+  "timed_scans": 24,
+  "median_ms": 1403,
+  "p95_ms": 1815
+}

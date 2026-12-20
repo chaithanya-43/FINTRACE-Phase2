@@ -1,0 +1,5 @@
+-r requirements.txt
+httpx>=0.28,<0.29
+pypdf>=6,<7
+pytest>=8.4,<10
+pytest-cov>=7,<8

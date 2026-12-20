@@ -1,0 +1,95 @@
+{
+  "model": "TF-IDF + Logistic Regression",
+  "training_records": 128,
+  "validation_records": 64,
+  "test_records": 120,
+  "total_records": 312,
+  "distinct_scenarios": 78,
+  "known_test_records": 96,
+  "correct_top1": 96,
+  "accuracy": 1.0,
+  "macro_f1": 1.0,
+  "labels": [
+    "card",
+    "investment",
+    "loan_app",
+    "upi"
+  ],
+  "per_class": {
+    "card": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 24.0
+    },
+    "investment": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 24.0
+    },
+    "loan_app": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 24.0
+    },
+    "upi": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 24.0
+    },
+    "accuracy": 1.0,
+    "macro avg": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 96.0
+    },
+    "weighted avg": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 96.0
+    }
+  },
+  "confusion_matrix": [
+    [
+      24,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      24,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      24,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      24
+    ]
+  ],
+  "suggestions": {
+    "known_suggested": 81,
+    "known_total": 96,
+    "correct_suggestions": 81,
+    "known_suggestion_accuracy": 1.0,
+    "unknown_abstained": 16,
+    "unknown_total": 24
+  },
+  "threshold": {
+    "minimum": 0.4,
+    "margin": 0.1
+  }
+}

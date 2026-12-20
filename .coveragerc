@@ -1,0 +1,8 @@
+[run]
+source = backend
+data_file = .local/nfr/.coverage
+
+[report]
+fail_under = 60
+show_missing = True
+precision = 2

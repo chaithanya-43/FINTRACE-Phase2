@@ -1,0 +1,313 @@
+id,scenario_group,split,fraud_type,language,description
+upi-collect-refund-1,upi-collect-refund,train,upi,en,A caller promised a refund and told me to approve a UPI collect request. Money went out of my bank.
+upi-collect-refund-2,upi-collect-refund,train,upi,en,Here is what happened. A caller promised a refund and told me to approve a UPI collect request. Money went out of my bank.
+upi-collect-refund-3,upi-collect-refund,train,upi,en,I am looking for help. A caller promised a refund and told me to approve a UPI collect request. Money went out of my bank.
+upi-collect-refund-4,upi-collect-refund,train,upi,en,I noticed it when I checked my records. A caller promised a refund and told me to approve a UPI collect request. Money went out of my bank.
+upi-qr-receive-1,upi-qr-receive,train,upi,en,A buyer asked me to scan a payment QR code to receive money. The UPI app showed that I had paid instead.
+upi-qr-receive-2,upi-qr-receive,train,upi,en,Here is what happened. A buyer asked me to scan a payment QR code to receive money. The UPI app showed that I had paid instead.
+upi-qr-receive-3,upi-qr-receive,train,upi,en,I am looking for help. A buyer asked me to scan a payment QR code to receive money. The UPI app showed that I had paid instead.
+upi-qr-receive-4,upi-qr-receive,train,upi,en,I noticed it when I checked my records. A buyer asked me to scan a payment QR code to receive money. The UPI app showed that I had paid instead.
+upi-unknown-vpa-1,upi-unknown-vpa,train,upi,en,My banking alert lists a UPI transfer to a payment handle that I do not know.
+upi-unknown-vpa-2,upi-unknown-vpa,train,upi,en,Here is what happened. My banking alert lists a UPI transfer to a payment handle that I do not know.
+upi-unknown-vpa-3,upi-unknown-vpa,train,upi,en,I am looking for help. My banking alert lists a UPI transfer to a payment handle that I do not know.
+upi-unknown-vpa-4,upi-unknown-vpa,train,upi,en,I noticed it when I checked my records. My banking alert lists a UPI transfer to a payment handle that I do not know.
+upi-request-contact-1,upi-request-contact,train,upi,en,The payment app showed a request from someone posing as a family member. I tapped pay and the funds moved.
+upi-request-contact-2,upi-request-contact,train,upi,en,Here is what happened. The payment app showed a request from someone posing as a family member. I tapped pay and the funds moved.
+upi-request-contact-3,upi-request-contact,train,upi,en,I am looking for help. The payment app showed a request from someone posing as a family member. I tapped pay and the funds moved.
+upi-request-contact-4,upi-request-contact,train,upi,en,I noticed it when I checked my records. The payment app showed a request from someone posing as a family member. I tapped pay and the funds moved.
+upi-vpa-typo-1,upi-vpa-typo,train,upi,en,I was sent a different UPI ID in a message and paid the wrong person through the payment app.
+upi-vpa-typo-2,upi-vpa-typo,train,upi,en,Here is what happened. I was sent a different UPI ID in a message and paid the wrong person through the payment app.
+upi-vpa-typo-3,upi-vpa-typo,train,upi,en,I am looking for help. I was sent a different UPI ID in a message and paid the wrong person through the payment app.
+upi-vpa-typo-4,upi-vpa-typo,train,upi,en,I noticed it when I checked my records. I was sent a different UPI ID in a message and paid the wrong person through the payment app.
+upi-merchant-double-1,upi-merchant-double,train,upi,en,"I paid a shop by scanning its QR code, then a second UPI debit appeared that I had never approved."
+upi-merchant-double-2,upi-merchant-double,train,upi,en,"Here is what happened. I paid a shop by scanning its QR code, then a second UPI debit appeared that I had never approved."
+upi-merchant-double-3,upi-merchant-double,train,upi,en,"I am looking for help. I paid a shop by scanning its QR code, then a second UPI debit appeared that I had never approved."
+upi-merchant-double-4,upi-merchant-double,train,upi,en,"I noticed it when I checked my records. I paid a shop by scanning its QR code, then a second UPI debit appeared that I had never approved."
+upi-fake-upi-support-1,upi-fake-upi-support,train,upi,en,Someone claiming to be UPI support walked me through a payment in my wallet app.
+upi-fake-upi-support-2,upi-fake-upi-support,train,upi,en,Here is what happened. Someone claiming to be UPI support walked me through a payment in my wallet app.
+upi-fake-upi-support-3,upi-fake-upi-support,train,upi,en,I am looking for help. Someone claiming to be UPI support walked me through a payment in my wallet app.
+upi-fake-upi-support-4,upi-fake-upi-support,train,upi,en,I noticed it when I checked my records. Someone claiming to be UPI support walked me through a payment in my wallet app.
+upi-request-no-loss-1,upi-request-no-loss,train,upi,en,I got an unsolicited collect request in my payment app and rejected it before any money left.
+upi-request-no-loss-2,upi-request-no-loss,train,upi,en,Here is what happened. I got an unsolicited collect request in my payment app and rejected it before any money left.
+upi-request-no-loss-3,upi-request-no-loss,train,upi,en,I am looking for help. I got an unsolicited collect request in my payment app and rejected it before any money left.
+upi-request-no-loss-4,upi-request-no-loss,train,upi,en,I noticed it when I checked my records. I got an unsolicited collect request in my payment app and rejected it before any money left.
+upi-vpa-alert-1,upi-vpa-alert,validation,upi,en,My bank text mentions an unknown debit to a UPI handle. I did not send the transfer.
+upi-vpa-alert-2,upi-vpa-alert,validation,upi,en,Here is what happened. My bank text mentions an unknown debit to a UPI handle. I did not send the transfer.
+upi-vpa-alert-3,upi-vpa-alert,validation,upi,en,I am looking for help. My bank text mentions an unknown debit to a UPI handle. I did not send the transfer.
+upi-vpa-alert-4,upi-vpa-alert,validation,upi,en,I noticed it when I checked my records. My bank text mentions an unknown debit to a UPI handle. I did not send the transfer.
+upi-qr-refund-mix-1,upi-qr-refund-mix,validation,upi,en,The shop sent me a QR image as a refund. My wallet showed a payment out when I scanned it.
+upi-qr-refund-mix-2,upi-qr-refund-mix,validation,upi,en,Here is what happened. The shop sent me a QR image as a refund. My wallet showed a payment out when I scanned it.
+upi-qr-refund-mix-3,upi-qr-refund-mix,validation,upi,en,I am looking for help. The shop sent me a QR image as a refund. My wallet showed a payment out when I scanned it.
+upi-qr-refund-mix-4,upi-qr-refund-mix,validation,upi,en,I noticed it when I checked my records. The shop sent me a QR image as a refund. My wallet showed a payment out when I scanned it.
+upi-pay-disguise-1,upi-pay-disguise,validation,upi,en,A stranger sent a request saying the money was waiting for me in a payment app. I approved it and lost the amount.
+upi-pay-disguise-2,upi-pay-disguise,validation,upi,en,Here is what happened. A stranger sent a request saying the money was waiting for me in a payment app. I approved it and lost the amount.
+upi-pay-disguise-3,upi-pay-disguise,validation,upi,en,I am looking for help. A stranger sent a request saying the money was waiting for me in a payment app. I approved it and lost the amount.
+upi-pay-disguise-4,upi-pay-disguise,validation,upi,en,I noticed it when I checked my records. A stranger sent a request saying the money was waiting for me in a payment app. I approved it and lost the amount.
+upi-payment-refund-demo-1,upi-payment-refund-demo,test,upi,en,Someone sent me a fake refund request and I approved it in my payment app. The balance went down.
+upi-payment-refund-demo-2,upi-payment-refund-demo,test,upi,en,Here is what happened. Someone sent me a fake refund request and I approved it in my payment app. The balance went down.
+upi-payment-refund-demo-3,upi-payment-refund-demo,test,upi,en,I am looking for help. Someone sent me a fake refund request and I approved it in my payment app. The balance went down.
+upi-payment-refund-demo-4,upi-payment-refund-demo,test,upi,en,I noticed it when I checked my records. Someone sent me a fake refund request and I approved it in my payment app. The balance went down.
+upi-debit-recent-1,upi-debit-recent,test,upi,en,My bank statement shows a person-to-person UPI debit I do not recognize.
+upi-debit-recent-2,upi-debit-recent,test,upi,en,Here is what happened. My bank statement shows a person-to-person UPI debit I do not recognize.
+upi-debit-recent-3,upi-debit-recent,test,upi,en,I am looking for help. My bank statement shows a person-to-person UPI debit I do not recognize.
+upi-debit-recent-4,upi-debit-recent,test,upi,en,I noticed it when I checked my records. My bank statement shows a person-to-person UPI debit I do not recognize.
+upi-impersonated-friend-1,upi-impersonated-friend,test,upi,en,Someone pretending to be a friend sent a collect request over UPI. I noticed the wrong name too late.
+upi-impersonated-friend-2,upi-impersonated-friend,test,upi,en,Here is what happened. Someone pretending to be a friend sent a collect request over UPI. I noticed the wrong name too late.
+upi-impersonated-friend-3,upi-impersonated-friend,test,upi,en,I am looking for help. Someone pretending to be a friend sent a collect request over UPI. I noticed the wrong name too late.
+upi-impersonated-friend-4,upi-impersonated-friend,test,upi,en,I noticed it when I checked my records. Someone pretending to be a friend sent a collect request over UPI. I noticed the wrong name too late.
+upi-payee-redirect-1,upi-payee-redirect,test,upi,en,A message replaced the seller's UPI address. The payment went to somebody else.
+upi-payee-redirect-2,upi-payee-redirect,test,upi,en,Here is what happened. A message replaced the seller's UPI address. The payment went to somebody else.
+upi-payee-redirect-3,upi-payee-redirect,test,upi,en,I am looking for help. A message replaced the seller's UPI address. The payment went to somebody else.
+upi-payee-redirect-4,upi-payee-redirect,test,upi,en,I noticed it when I checked my records. A message replaced the seller's UPI address. The payment went to somebody else.
+upi-qr-debit-1,upi-qr-debit,test,upi,en,I thought scanning the merchant's QR would credit my account. The wallet receipt shows a transfer I made.
+upi-qr-debit-2,upi-qr-debit,test,upi,en,Here is what happened. I thought scanning the merchant's QR would credit my account. The wallet receipt shows a transfer I made.
+upi-qr-debit-3,upi-qr-debit,test,upi,en,I am looking for help. I thought scanning the merchant's QR would credit my account. The wallet receipt shows a transfer I made.
+upi-qr-debit-4,upi-qr-debit,test,upi,en,I noticed it when I checked my records. I thought scanning the merchant's QR would credit my account. The wallet receipt shows a transfer I made.
+upi-app-request-denied-1,upi-app-request-denied,test,upi,en,I declined an unfamiliar request to pay in my wallet app. I did not lose any money.
+upi-app-request-denied-2,upi-app-request-denied,test,upi,en,Here is what happened. I declined an unfamiliar request to pay in my wallet app. I did not lose any money.
+upi-app-request-denied-3,upi-app-request-denied,test,upi,en,I am looking for help. I declined an unfamiliar request to pay in my wallet app. I did not lose any money.
+upi-app-request-denied-4,upi-app-request-denied,test,upi,en,I noticed it when I checked my records. I declined an unfamiliar request to pay in my wallet app. I did not lose any money.
+card-unknown-statement-1,card-unknown-statement,train,card,en,An overseas purchase appeared on my credit card statement and I did not make it.
+card-unknown-statement-2,card-unknown-statement,train,card,en,Here is what happened. An overseas purchase appeared on my credit card statement and I did not make it.
+card-unknown-statement-3,card-unknown-statement,train,card,en,I am looking for help. An overseas purchase appeared on my credit card statement and I did not make it.
+card-unknown-statement-4,card-unknown-statement,train,card,en,I noticed it when I checked my records. An overseas purchase appeared on my credit card statement and I did not make it.
+card-pos-repeat-1,card-pos-repeat,train,card,en,A payment terminal charged my debit card twice at the shop.
+card-pos-repeat-2,card-pos-repeat,train,card,en,Here is what happened. A payment terminal charged my debit card twice at the shop.
+card-pos-repeat-3,card-pos-repeat,train,card,en,I am looking for help. A payment terminal charged my debit card twice at the shop.
+card-pos-repeat-4,card-pos-repeat,train,card,en,I noticed it when I checked my records. A payment terminal charged my debit card twice at the shop.
+card-card-verification-1,card-card-verification,train,card,en,A caller pretended to be my card issuer. Soon afterwards unauthorized card purchases appeared.
+card-card-verification-2,card-card-verification,train,card,en,Here is what happened. A caller pretended to be my card issuer. Soon afterwards unauthorized card purchases appeared.
+card-card-verification-3,card-card-verification,train,card,en,I am looking for help. A caller pretended to be my card issuer. Soon afterwards unauthorized card purchases appeared.
+card-card-verification-4,card-card-verification,train,card,en,I noticed it when I checked my records. A caller pretended to be my card issuer. Soon afterwards unauthorized card purchases appeared.
+card-recurring-charge-1,card-recurring-charge,train,card,en,I found repeated subscription charges on my credit card for a merchant I have never used.
+card-recurring-charge-2,card-recurring-charge,train,card,en,Here is what happened. I found repeated subscription charges on my credit card for a merchant I have never used.
+card-recurring-charge-3,card-recurring-charge,train,card,en,I am looking for help. I found repeated subscription charges on my credit card for a merchant I have never used.
+card-recurring-charge-4,card-recurring-charge,train,card,en,I noticed it when I checked my records. I found repeated subscription charges on my credit card for a merchant I have never used.
+card-replacement-fee-1,card-replacement-fee,train,card,en,Someone pressured me to pay for a replacement bank card. The payment turned out to be an unauthorized card charge.
+card-replacement-fee-2,card-replacement-fee,train,card,en,Here is what happened. Someone pressured me to pay for a replacement bank card. The payment turned out to be an unauthorized card charge.
+card-replacement-fee-3,card-replacement-fee,train,card,en,I am looking for help. Someone pressured me to pay for a replacement bank card. The payment turned out to be an unauthorized card charge.
+card-replacement-fee-4,card-replacement-fee,train,card,en,I noticed it when I checked my records. Someone pressured me to pay for a replacement bank card. The payment turned out to be an unauthorized card charge.
+card-online-checkout-1,card-online-checkout,train,card,en,I entered debit card details at an online checkout and later noticed a charge from an unfamiliar merchant.
+card-online-checkout-2,card-online-checkout,train,card,en,Here is what happened. I entered debit card details at an online checkout and later noticed a charge from an unfamiliar merchant.
+card-online-checkout-3,card-online-checkout,train,card,en,I am looking for help. I entered debit card details at an online checkout and later noticed a charge from an unfamiliar merchant.
+card-online-checkout-4,card-online-checkout,train,card,en,I noticed it when I checked my records. I entered debit card details at an online checkout and later noticed a charge from an unfamiliar merchant.
+card-contactless-1,card-contactless,train,card,en,There is a contactless charge on my card even though I never used it that day.
+card-contactless-2,card-contactless,train,card,en,Here is what happened. There is a contactless charge on my card even though I never used it that day.
+card-contactless-3,card-contactless,train,card,en,I am looking for help. There is a contactless charge on my card even though I never used it that day.
+card-contactless-4,card-contactless,train,card,en,I noticed it when I checked my records. There is a contactless charge on my card even though I never used it that day.
+card-attempt-text-1,card-attempt-text,train,card,en,A merchant checkout asked for my bank card information. I exited before it charged my card.
+card-attempt-text-2,card-attempt-text,train,card,en,Here is what happened. A merchant checkout asked for my bank card information. I exited before it charged my card.
+card-attempt-text-3,card-attempt-text,train,card,en,I am looking for help. A merchant checkout asked for my bank card information. I exited before it charged my card.
+card-attempt-text-4,card-attempt-text,train,card,en,I noticed it when I checked my records. A merchant checkout asked for my bank card information. I exited before it charged my card.
+card-card-text-1,card-card-text,validation,card,en,The card issuer sent a purchase alert for a store I never visited.
+card-card-text-2,card-card-text,validation,card,en,Here is what happened. The card issuer sent a purchase alert for a store I never visited.
+card-card-text-3,card-card-text,validation,card,en,I am looking for help. The card issuer sent a purchase alert for a store I never visited.
+card-card-text-4,card-card-text,validation,card,en,I noticed it when I checked my records. The card issuer sent a purchase alert for a store I never visited.
+card-foreign-invoice-1,card-foreign-invoice,validation,card,en,My card bill has a foreign currency charge that I never authorized.
+card-foreign-invoice-2,card-foreign-invoice,validation,card,en,Here is what happened. My card bill has a foreign currency charge that I never authorized.
+card-foreign-invoice-3,card-foreign-invoice,validation,card,en,I am looking for help. My card bill has a foreign currency charge that I never authorized.
+card-foreign-invoice-4,card-foreign-invoice,validation,card,en,I noticed it when I checked my records. My card bill has a foreign currency charge that I never authorized.
+card-terminal-suspicious-1,card-terminal-suspicious,validation,card,en,My credit card was used at a payment terminal while I had it at home.
+card-terminal-suspicious-2,card-terminal-suspicious,validation,card,en,Here is what happened. My credit card was used at a payment terminal while I had it at home.
+card-terminal-suspicious-3,card-terminal-suspicious,validation,card,en,I am looking for help. My credit card was used at a payment terminal while I had it at home.
+card-terminal-suspicious-4,card-terminal-suspicious,validation,card,en,I noticed it when I checked my records. My credit card was used at a payment terminal while I had it at home.
+card-subscription-cancel-1,card-subscription-cancel,test,card,en,My credit card keeps getting billed by a subscription merchant after I cancelled it.
+card-subscription-cancel-2,card-subscription-cancel,test,card,en,Here is what happened. My credit card keeps getting billed by a subscription merchant after I cancelled it.
+card-subscription-cancel-3,card-subscription-cancel,test,card,en,I am looking for help. My credit card keeps getting billed by a subscription merchant after I cancelled it.
+card-subscription-cancel-4,card-subscription-cancel,test,card,en,I noticed it when I checked my records. My credit card keeps getting billed by a subscription merchant after I cancelled it.
+card-ecommerce-alert-1,card-ecommerce-alert,test,card,en,My issuer sent a notification for an online debit card purchase that I did not make.
+card-ecommerce-alert-2,card-ecommerce-alert,test,card,en,Here is what happened. My issuer sent a notification for an online debit card purchase that I did not make.
+card-ecommerce-alert-3,card-ecommerce-alert,test,card,en,I am looking for help. My issuer sent a notification for an online debit card purchase that I did not make.
+card-ecommerce-alert-4,card-ecommerce-alert,test,card,en,I noticed it when I checked my records. My issuer sent a notification for an online debit card purchase that I did not make.
+card-card-tap-1,card-card-tap,test,card,en,A transaction terminal registered a tap payment against my card that I never approved.
+card-card-tap-2,card-card-tap,test,card,en,Here is what happened. A transaction terminal registered a tap payment against my card that I never approved.
+card-card-tap-3,card-card-tap,test,card,en,I am looking for help. A transaction terminal registered a tap payment against my card that I never approved.
+card-card-tap-4,card-card-tap,test,card,en,I noticed it when I checked my records. A transaction terminal registered a tap payment against my card that I never approved.
+card-duplicate-in-person-1,card-duplicate-in-person,test,card,en,I paid once at the counter but the debit card statement shows a second charge.
+card-duplicate-in-person-2,card-duplicate-in-person,test,card,en,Here is what happened. I paid once at the counter but the debit card statement shows a second charge.
+card-duplicate-in-person-3,card-duplicate-in-person,test,card,en,I am looking for help. I paid once at the counter but the debit card statement shows a second charge.
+card-duplicate-in-person-4,card-duplicate-in-person,test,card,en,I noticed it when I checked my records. I paid once at the counter but the debit card statement shows a second charge.
+card-card-phishing-no-loss-1,card-card-phishing-no-loss,test,card,en,A fake expiry alert wanted my credit card details. I closed it before entering anything.
+card-card-phishing-no-loss-2,card-card-phishing-no-loss,test,card,en,Here is what happened. A fake expiry alert wanted my credit card details. I closed it before entering anything.
+card-card-phishing-no-loss-3,card-card-phishing-no-loss,test,card,en,I am looking for help. A fake expiry alert wanted my credit card details. I closed it before entering anything.
+card-card-phishing-no-loss-4,card-card-phishing-no-loss,test,card,en,I noticed it when I checked my records. A fake expiry alert wanted my credit card details. I closed it before entering anything.
+card-card-issuer-id-1,card-card-issuer-id,test,card,en,I see a merchant charge in the card section of my bank app. The actual card has not left my wallet.
+card-card-issuer-id-2,card-card-issuer-id,test,card,en,Here is what happened. I see a merchant charge in the card section of my bank app. The actual card has not left my wallet.
+card-card-issuer-id-3,card-card-issuer-id,test,card,en,I am looking for help. I see a merchant charge in the card section of my bank app. The actual card has not left my wallet.
+card-card-issuer-id-4,card-card-issuer-id,test,card,en,I noticed it when I checked my records. I see a merchant charge in the card section of my bank app. The actual card has not left my wallet.
+loan_app-advance-disbursal-1,loan_app-advance-disbursal,train,loan_app,en,A loan app asked for an upfront processing fee but the loan was never disbursed.
+loan_app-advance-disbursal-2,loan_app-advance-disbursal,train,loan_app,en,Here is what happened. A loan app asked for an upfront processing fee but the loan was never disbursed.
+loan_app-advance-disbursal-3,loan_app-advance-disbursal,train,loan_app,en,I am looking for help. A loan app asked for an upfront processing fee but the loan was never disbursed.
+loan_app-advance-disbursal-4,loan_app-advance-disbursal,train,loan_app,en,I noticed it when I checked my records. A loan app asked for an upfront processing fee but the loan was never disbursed.
+loan_app-contact-permissions-1,loan_app-contact-permissions,train,loan_app,en,An instant loan app accessed my contacts and threatened to message them unless I paid.
+loan_app-contact-permissions-2,loan_app-contact-permissions,train,loan_app,en,Here is what happened. An instant loan app accessed my contacts and threatened to message them unless I paid.
+loan_app-contact-permissions-3,loan_app-contact-permissions,train,loan_app,en,I am looking for help. An instant loan app accessed my contacts and threatened to message them unless I paid.
+loan_app-contact-permissions-4,loan_app-contact-permissions,train,loan_app,en,I noticed it when I checked my records. An instant loan app accessed my contacts and threatened to message them unless I paid.
+loan_app-unexpected-loan-fee-1,loan_app-unexpected-loan-fee,train,loan_app,en,A lending app debited an unexpected service charge after I applied for a short-term loan.
+loan_app-unexpected-loan-fee-2,loan_app-unexpected-loan-fee,train,loan_app,en,Here is what happened. A lending app debited an unexpected service charge after I applied for a short-term loan.
+loan_app-unexpected-loan-fee-3,loan_app-unexpected-loan-fee,train,loan_app,en,I am looking for help. A lending app debited an unexpected service charge after I applied for a short-term loan.
+loan_app-unexpected-loan-fee-4,loan_app-unexpected-loan-fee,train,loan_app,en,I noticed it when I checked my records. A lending app debited an unexpected service charge after I applied for a short-term loan.
+loan_app-lender-deposit-1,loan_app-lender-deposit,train,loan_app,en,The lender said I must pay a security deposit first to approve the loan application.
+loan_app-lender-deposit-2,loan_app-lender-deposit,train,loan_app,en,Here is what happened. The lender said I must pay a security deposit first to approve the loan application.
+loan_app-lender-deposit-3,loan_app-lender-deposit,train,loan_app,en,I am looking for help. The lender said I must pay a security deposit first to approve the loan application.
+loan_app-lender-deposit-4,loan_app-lender-deposit,train,loan_app,en,I noticed it when I checked my records. The lender said I must pay a security deposit first to approve the loan application.
+loan_app-false-repayment-1,loan_app-false-repayment,train,loan_app,en,A loan app claims I owe repayment even though I never received any loan.
+loan_app-false-repayment-2,loan_app-false-repayment,train,loan_app,en,Here is what happened. A loan app claims I owe repayment even though I never received any loan.
+loan_app-false-repayment-3,loan_app-false-repayment,train,loan_app,en,I am looking for help. A loan app claims I owe repayment even though I never received any loan.
+loan_app-false-repayment-4,loan_app-false-repayment,train,loan_app,en,I noticed it when I checked my records. A loan app claims I owe repayment even though I never received any loan.
+loan_app-application-insurance-1,loan_app-application-insurance,train,loan_app,en,An app demanded an insurance charge before it would release my personal loan.
+loan_app-application-insurance-2,loan_app-application-insurance,train,loan_app,en,Here is what happened. An app demanded an insurance charge before it would release my personal loan.
+loan_app-application-insurance-3,loan_app-application-insurance,train,loan_app,en,I am looking for help. An app demanded an insurance charge before it would release my personal loan.
+loan_app-application-insurance-4,loan_app-application-insurance,train,loan_app,en,I noticed it when I checked my records. An app demanded an insurance charge before it would release my personal loan.
+loan_app-repayment-pressure-1,loan_app-repayment-pressure,train,loan_app,en,People from a lending app are harassing me about a repayment that does not match the amount borrowed.
+loan_app-repayment-pressure-2,loan_app-repayment-pressure,train,loan_app,en,Here is what happened. People from a lending app are harassing me about a repayment that does not match the amount borrowed.
+loan_app-repayment-pressure-3,loan_app-repayment-pressure,train,loan_app,en,I am looking for help. People from a lending app are harassing me about a repayment that does not match the amount borrowed.
+loan_app-repayment-pressure-4,loan_app-repayment-pressure,train,loan_app,en,I noticed it when I checked my records. People from a lending app are harassing me about a repayment that does not match the amount borrowed.
+loan_app-application-dropped-1,loan_app-application-dropped,train,loan_app,en,I left a borrowing app after it asked for access to my phone contacts and a registration fee.
+loan_app-application-dropped-2,loan_app-application-dropped,train,loan_app,en,Here is what happened. I left a borrowing app after it asked for access to my phone contacts and a registration fee.
+loan_app-application-dropped-3,loan_app-application-dropped,train,loan_app,en,I am looking for help. I left a borrowing app after it asked for access to my phone contacts and a registration fee.
+loan_app-application-dropped-4,loan_app-application-dropped,train,loan_app,en,I noticed it when I checked my records. I left a borrowing app after it asked for access to my phone contacts and a registration fee.
+loan_app-sanction-payment-1,loan_app-sanction-payment,validation,loan_app,en,An online lender promised to sanction a small loan but required me to transfer a fee first.
+loan_app-sanction-payment-2,loan_app-sanction-payment,validation,loan_app,en,Here is what happened. An online lender promised to sanction a small loan but required me to transfer a fee first.
+loan_app-sanction-payment-3,loan_app-sanction-payment,validation,loan_app,en,I am looking for help. An online lender promised to sanction a small loan but required me to transfer a fee first.
+loan_app-sanction-payment-4,loan_app-sanction-payment,validation,loan_app,en,I noticed it when I checked my records. An online lender promised to sanction a small loan but required me to transfer a fee first.
+loan_app-loan-fee-phone-1,loan_app-loan-fee-phone,validation,loan_app,en,A short-term loan application wanted an advance fee in exchange for releasing the funds.
+loan_app-loan-fee-phone-2,loan_app-loan-fee-phone,validation,loan_app,en,Here is what happened. A short-term loan application wanted an advance fee in exchange for releasing the funds.
+loan_app-loan-fee-phone-3,loan_app-loan-fee-phone,validation,loan_app,en,I am looking for help. A short-term loan application wanted an advance fee in exchange for releasing the funds.
+loan_app-loan-fee-phone-4,loan_app-loan-fee-phone,validation,loan_app,en,I noticed it when I checked my records. A short-term loan application wanted an advance fee in exchange for releasing the funds.
+loan_app-unexplained-repayment-1,loan_app-unexplained-repayment,validation,loan_app,en,The lending app is sending abusive messages and demanding another loan repayment.
+loan_app-unexplained-repayment-2,loan_app-unexplained-repayment,validation,loan_app,en,Here is what happened. The lending app is sending abusive messages and demanding another loan repayment.
+loan_app-unexplained-repayment-3,loan_app-unexplained-repayment,validation,loan_app,en,I am looking for help. The lending app is sending abusive messages and demanding another loan repayment.
+loan_app-unexplained-repayment-4,loan_app-unexplained-repayment,validation,loan_app,en,I noticed it when I checked my records. The lending app is sending abusive messages and demanding another loan repayment.
+loan_app-credit-upfront-1,loan_app-credit-upfront,test,loan_app,en,An app promising instant credit demanded money up front. It never gave me the loan.
+loan_app-credit-upfront-2,loan_app-credit-upfront,test,loan_app,en,Here is what happened. An app promising instant credit demanded money up front. It never gave me the loan.
+loan_app-credit-upfront-3,loan_app-credit-upfront,test,loan_app,en,I am looking for help. An app promising instant credit demanded money up front. It never gave me the loan.
+loan_app-credit-upfront-4,loan_app-credit-upfront,test,loan_app,en,I noticed it when I checked my records. An app promising instant credit demanded money up front. It never gave me the loan.
+loan_app-emergency-borrowing-1,loan_app-emergency-borrowing,test,loan_app,en,I tried an emergency borrowing app and paid the processing charge. The promised funds never arrived.
+loan_app-emergency-borrowing-2,loan_app-emergency-borrowing,test,loan_app,en,Here is what happened. I tried an emergency borrowing app and paid the processing charge. The promised funds never arrived.
+loan_app-emergency-borrowing-3,loan_app-emergency-borrowing,test,loan_app,en,I am looking for help. I tried an emergency borrowing app and paid the processing charge. The promised funds never arrived.
+loan_app-emergency-borrowing-4,loan_app-emergency-borrowing,test,loan_app,en,I noticed it when I checked my records. I tried an emergency borrowing app and paid the processing charge. The promised funds never arrived.
+loan_app-threatened-contacts-1,loan_app-threatened-contacts,test,loan_app,en,A mobile loan company threatened to call everyone on my contact list unless I transferred more money.
+loan_app-threatened-contacts-2,loan_app-threatened-contacts,test,loan_app,en,Here is what happened. A mobile loan company threatened to call everyone on my contact list unless I transferred more money.
+loan_app-threatened-contacts-3,loan_app-threatened-contacts,test,loan_app,en,I am looking for help. A mobile loan company threatened to call everyone on my contact list unless I transferred more money.
+loan_app-threatened-contacts-4,loan_app-threatened-contacts,test,loan_app,en,I noticed it when I checked my records. A mobile loan company threatened to call everyone on my contact list unless I transferred more money.
+loan_app-release-insurance-1,loan_app-release-insurance,test,loan_app,en,The app told me to pay for insurance before the lender would release the personal loan.
+loan_app-release-insurance-2,loan_app-release-insurance,test,loan_app,en,Here is what happened. The app told me to pay for insurance before the lender would release the personal loan.
+loan_app-release-insurance-3,loan_app-release-insurance,test,loan_app,en,I am looking for help. The app told me to pay for insurance before the lender would release the personal loan.
+loan_app-release-insurance-4,loan_app-release-insurance,test,loan_app,en,I noticed it when I checked my records. The app told me to pay for insurance before the lender would release the personal loan.
+loan_app-unauthorized-fee-1,loan_app-unauthorized-fee,test,loan_app,en,I see a charge from the lending app despite withdrawing my application to borrow money.
+loan_app-unauthorized-fee-2,loan_app-unauthorized-fee,test,loan_app,en,Here is what happened. I see a charge from the lending app despite withdrawing my application to borrow money.
+loan_app-unauthorized-fee-3,loan_app-unauthorized-fee,test,loan_app,en,I am looking for help. I see a charge from the lending app despite withdrawing my application to borrow money.
+loan_app-unauthorized-fee-4,loan_app-unauthorized-fee,test,loan_app,en,I noticed it when I checked my records. I see a charge from the lending app despite withdrawing my application to borrow money.
+loan_app-suspicious-install-1,loan_app-suspicious-install,test,loan_app,en,A quick loan app asked for full access to my contacts just to see my borrowing limit. I declined.
+loan_app-suspicious-install-2,loan_app-suspicious-install,test,loan_app,en,Here is what happened. A quick loan app asked for full access to my contacts just to see my borrowing limit. I declined.
+loan_app-suspicious-install-3,loan_app-suspicious-install,test,loan_app,en,I am looking for help. A quick loan app asked for full access to my contacts just to see my borrowing limit. I declined.
+loan_app-suspicious-install-4,loan_app-suspicious-install,test,loan_app,en,I noticed it when I checked my records. A quick loan app asked for full access to my contacts just to see my borrowing limit. I declined.
+investment-guaranteed-stocks-1,investment-guaranteed-stocks,train,investment,en,A trading group promised guaranteed stock profits and asked me to deposit money into an investment platform.
+investment-guaranteed-stocks-2,investment-guaranteed-stocks,train,investment,en,Here is what happened. A trading group promised guaranteed stock profits and asked me to deposit money into an investment platform.
+investment-guaranteed-stocks-3,investment-guaranteed-stocks,train,investment,en,I am looking for help. A trading group promised guaranteed stock profits and asked me to deposit money into an investment platform.
+investment-guaranteed-stocks-4,investment-guaranteed-stocks,train,investment,en,I noticed it when I checked my records. A trading group promised guaranteed stock profits and asked me to deposit money into an investment platform.
+investment-withdrawal-tax-1,investment-withdrawal-tax,train,investment,en,I can see a profit in the investment app but it asks for another fee before I can withdraw.
+investment-withdrawal-tax-2,investment-withdrawal-tax,train,investment,en,Here is what happened. I can see a profit in the investment app but it asks for another fee before I can withdraw.
+investment-withdrawal-tax-3,investment-withdrawal-tax,train,investment,en,I am looking for help. I can see a profit in the investment app but it asks for another fee before I can withdraw.
+investment-withdrawal-tax-4,investment-withdrawal-tax,train,investment,en,I noticed it when I checked my records. I can see a profit in the investment app but it asks for another fee before I can withdraw.
+investment-crypto-profit-1,investment-crypto-profit,train,investment,en,A group sold me a crypto investment plan and promised high returns every week.
+investment-crypto-profit-2,investment-crypto-profit,train,investment,en,Here is what happened. A group sold me a crypto investment plan and promised high returns every week.
+investment-crypto-profit-3,investment-crypto-profit,train,investment,en,I am looking for help. A group sold me a crypto investment plan and promised high returns every week.
+investment-crypto-profit-4,investment-crypto-profit,train,investment,en,I noticed it when I checked my records. A group sold me a crypto investment plan and promised high returns every week.
+investment-fake-broker-1,investment-fake-broker,train,investment,en,"An online broker asked me to fund a trading account, then blocked me from accessing the money."
+investment-fake-broker-2,investment-fake-broker,train,investment,en,"Here is what happened. An online broker asked me to fund a trading account, then blocked me from accessing the money."
+investment-fake-broker-3,investment-fake-broker,train,investment,en,"I am looking for help. An online broker asked me to fund a trading account, then blocked me from accessing the money."
+investment-fake-broker-4,investment-fake-broker,train,investment,en,"I noticed it when I checked my records. An online broker asked me to fund a trading account, then blocked me from accessing the money."
+investment-profit-scheme-1,investment-profit-scheme,train,investment,en,Someone promised to double my savings by putting them in an investment scheme.
+investment-profit-scheme-2,investment-profit-scheme,train,investment,en,Here is what happened. Someone promised to double my savings by putting them in an investment scheme.
+investment-profit-scheme-3,investment-profit-scheme,train,investment,en,I am looking for help. Someone promised to double my savings by putting them in an investment scheme.
+investment-profit-scheme-4,investment-profit-scheme,train,investment,en,I noticed it when I checked my records. Someone promised to double my savings by putting them in an investment scheme.
+investment-paid-signals-1,investment-paid-signals,train,investment,en,A private trading club offered investment signals and asked me to send money for a guaranteed return.
+investment-paid-signals-2,investment-paid-signals,train,investment,en,Here is what happened. A private trading club offered investment signals and asked me to send money for a guaranteed return.
+investment-paid-signals-3,investment-paid-signals,train,investment,en,I am looking for help. A private trading club offered investment signals and asked me to send money for a guaranteed return.
+investment-paid-signals-4,investment-paid-signals,train,investment,en,I noticed it when I checked my records. A private trading club offered investment signals and asked me to send money for a guaranteed return.
+investment-shares-message-1,investment-shares-message,train,investment,en,People invited me to buy shares through their platform and claimed my deposit could not lose value.
+investment-shares-message-2,investment-shares-message,train,investment,en,Here is what happened. People invited me to buy shares through their platform and claimed my deposit could not lose value.
+investment-shares-message-3,investment-shares-message,train,investment,en,I am looking for help. People invited me to buy shares through their platform and claimed my deposit could not lose value.
+investment-shares-message-4,investment-shares-message,train,investment,en,I noticed it when I checked my records. People invited me to buy shares through their platform and claimed my deposit could not lose value.
+investment-unfamiliar-topup-1,investment-unfamiliar-topup,train,investment,en,There is a charge funding a trading account on a brokerage app I did not authorize.
+investment-unfamiliar-topup-2,investment-unfamiliar-topup,train,investment,en,Here is what happened. There is a charge funding a trading account on a brokerage app I did not authorize.
+investment-unfamiliar-topup-3,investment-unfamiliar-topup,train,investment,en,I am looking for help. There is a charge funding a trading account on a brokerage app I did not authorize.
+investment-unfamiliar-topup-4,investment-unfamiliar-topup,train,investment,en,I noticed it when I checked my records. There is a charge funding a trading account on a brokerage app I did not authorize.
+investment-tax-for-payout-1,investment-tax-for-payout,validation,investment,en,A broker says I must pay a tax before I can withdraw profits from my stock account.
+investment-tax-for-payout-2,investment-tax-for-payout,validation,investment,en,Here is what happened. A broker says I must pay a tax before I can withdraw profits from my stock account.
+investment-tax-for-payout-3,investment-tax-for-payout,validation,investment,en,I am looking for help. A broker says I must pay a tax before I can withdraw profits from my stock account.
+investment-tax-for-payout-4,investment-tax-for-payout,validation,investment,en,I noticed it when I checked my records. A broker says I must pay a tax before I can withdraw profits from my stock account.
+investment-trading-deposit-1,investment-trading-deposit,validation,investment,en,An investment group requested a deposit and advertised a guaranteed monthly gain.
+investment-trading-deposit-2,investment-trading-deposit,validation,investment,en,Here is what happened. An investment group requested a deposit and advertised a guaranteed monthly gain.
+investment-trading-deposit-3,investment-trading-deposit,validation,investment,en,I am looking for help. An investment group requested a deposit and advertised a guaranteed monthly gain.
+investment-trading-deposit-4,investment-trading-deposit,validation,investment,en,I noticed it when I checked my records. An investment group requested a deposit and advertised a guaranteed monthly gain.
+investment-stock-disappeared-1,investment-stock-disappeared,validation,investment,en,"I paid a person who promised to buy shares for me, and that person disappeared."
+investment-stock-disappeared-2,investment-stock-disappeared,validation,investment,en,"Here is what happened. I paid a person who promised to buy shares for me, and that person disappeared."
+investment-stock-disappeared-3,investment-stock-disappeared,validation,investment,en,"I am looking for help. I paid a person who promised to buy shares for me, and that person disappeared."
+investment-stock-disappeared-4,investment-stock-disappeared,validation,investment,en,"I noticed it when I checked my records. I paid a person who promised to buy shares for me, and that person disappeared."
+investment-fixed-daily-yield-1,investment-fixed-daily-yield,test,investment,en,A chat group promised fixed daily profits if I funded a stock trading account.
+investment-fixed-daily-yield-2,investment-fixed-daily-yield,test,investment,en,Here is what happened. A chat group promised fixed daily profits if I funded a stock trading account.
+investment-fixed-daily-yield-3,investment-fixed-daily-yield,test,investment,en,I am looking for help. A chat group promised fixed daily profits if I funded a stock trading account.
+investment-fixed-daily-yield-4,investment-fixed-daily-yield,test,investment,en,I noticed it when I checked my records. A chat group promised fixed daily profits if I funded a stock trading account.
+investment-portfolio-withdraw-1,investment-portfolio-withdraw,test,investment,en,The investment platform will not release my portfolio profits unless I send more money.
+investment-portfolio-withdraw-2,investment-portfolio-withdraw,test,investment,en,Here is what happened. The investment platform will not release my portfolio profits unless I send more money.
+investment-portfolio-withdraw-3,investment-portfolio-withdraw,test,investment,en,I am looking for help. The investment platform will not release my portfolio profits unless I send more money.
+investment-portfolio-withdraw-4,investment-portfolio-withdraw,test,investment,en,I noticed it when I checked my records. The investment platform will not release my portfolio profits unless I send more money.
+investment-fake-asset-returns-1,investment-fake-asset-returns,test,investment,en,Someone said I could double my money by buying digital assets in their app.
+investment-fake-asset-returns-2,investment-fake-asset-returns,test,investment,en,Here is what happened. Someone said I could double my money by buying digital assets in their app.
+investment-fake-asset-returns-3,investment-fake-asset-returns,test,investment,en,I am looking for help. Someone said I could double my money by buying digital assets in their app.
+investment-fake-asset-returns-4,investment-fake-asset-returns,test,investment,en,I noticed it when I checked my records. Someone said I could double my money by buying digital assets in their app.
+investment-unapproved-broker-payment-1,investment-unapproved-broker-payment,test,investment,en,My account shows a transfer to an investment broker I do not use.
+investment-unapproved-broker-payment-2,investment-unapproved-broker-payment,test,investment,en,Here is what happened. My account shows a transfer to an investment broker I do not use.
+investment-unapproved-broker-payment-3,investment-unapproved-broker-payment,test,investment,en,I am looking for help. My account shows a transfer to an investment broker I do not use.
+investment-unapproved-broker-payment-4,investment-unapproved-broker-payment,test,investment,en,I noticed it when I checked my records. My account shows a transfer to an investment broker I do not use.
+investment-high-yield-link-1,investment-high-yield-link,test,investment,en,I received a link to a scheme promising unusually high investment returns. I did not pay.
+investment-high-yield-link-2,investment-high-yield-link,test,investment,en,Here is what happened. I received a link to a scheme promising unusually high investment returns. I did not pay.
+investment-high-yield-link-3,investment-high-yield-link,test,investment,en,I am looking for help. I received a link to a scheme promising unusually high investment returns. I did not pay.
+investment-high-yield-link-4,investment-high-yield-link,test,investment,en,I noticed it when I checked my records. I received a link to a scheme promising unusually high investment returns. I did not pay.
+investment-broker-vanished-1,investment-broker-vanished,test,investment,en,An advisor took a deposit to trade shares on my behalf and then stopped replying.
+investment-broker-vanished-2,investment-broker-vanished,test,investment,en,Here is what happened. An advisor took a deposit to trade shares on my behalf and then stopped replying.
+investment-broker-vanished-3,investment-broker-vanished,test,investment,en,I am looking for help. An advisor took a deposit to trade shares on my behalf and then stopped replying.
+investment-broker-vanished-4,investment-broker-vanished,test,investment,en,I noticed it when I checked my records. An advisor took a deposit to trade shares on my behalf and then stopped replying.
+unknown-vague-loss-1,unknown-vague-loss,validation,unknown,en,My account balance went down this morning and I do not know why.
+unknown-vague-loss-2,unknown-vague-loss,validation,unknown,en,Here is what happened. My account balance went down this morning and I do not know why.
+unknown-vague-loss-3,unknown-vague-loss,validation,unknown,en,I am looking for help. My account balance went down this morning and I do not know why.
+unknown-vague-loss-4,unknown-vague-loss,validation,unknown,en,I noticed it when I checked my records. My account balance went down this morning and I do not know why.
+unknown-plain-contact-1,unknown-plain-contact,validation,unknown,en,I received a message from an unknown person asking me to call them.
+unknown-plain-contact-2,unknown-plain-contact,validation,unknown,en,Here is what happened. I received a message from an unknown person asking me to call them.
+unknown-plain-contact-3,unknown-plain-contact,validation,unknown,en,I am looking for help. I received a message from an unknown person asking me to call them.
+unknown-plain-contact-4,unknown-plain-contact,validation,unknown,en,I noticed it when I checked my records. I received a message from an unknown person asking me to call them.
+unknown-multiple-possible-1,unknown-multiple-possible,validation,unknown,en,I see a payment linked to a trading group and a loan app. I cannot tell which one this report is about.
+unknown-multiple-possible-2,unknown-multiple-possible,validation,unknown,en,Here is what happened. I see a payment linked to a trading group and a loan app. I cannot tell which one this report is about.
+unknown-multiple-possible-3,unknown-multiple-possible,validation,unknown,en,I am looking for help. I see a payment linked to a trading group and a loan app. I cannot tell which one this report is about.
+unknown-multiple-possible-4,unknown-multiple-possible,validation,unknown,en,I noticed it when I checked my records. I see a payment linked to a trading group and a loan app. I cannot tell which one this report is about.
+unknown-ordinary-transfer-1,unknown-ordinary-transfer,validation,unknown,en,I paid someone last week and want to check whether the money arrived.
+unknown-ordinary-transfer-2,unknown-ordinary-transfer,validation,unknown,en,Here is what happened. I paid someone last week and want to check whether the money arrived.
+unknown-ordinary-transfer-3,unknown-ordinary-transfer,validation,unknown,en,I am looking for help. I paid someone last week and want to check whether the money arrived.
+unknown-ordinary-transfer-4,unknown-ordinary-transfer,validation,unknown,en,I noticed it when I checked my records. I paid someone last week and want to check whether the money arrived.
+unknown-no-context-1,unknown-no-context,test,unknown,en,Someone cheated me and took money. I have no further details yet.
+unknown-no-context-2,unknown-no-context,test,unknown,en,Here is what happened. Someone cheated me and took money. I have no further details yet.
+unknown-no-context-3,unknown-no-context,test,unknown,en,I am looking for help. Someone cheated me and took money. I have no further details yet.
+unknown-no-context-4,unknown-no-context,test,unknown,en,I noticed it when I checked my records. Someone cheated me and took money. I have no further details yet.
+unknown-suspicious-text-1,unknown-suspicious-text,test,unknown,en,An unknown number sent me a message with a link. I did not open it.
+unknown-suspicious-text-2,unknown-suspicious-text,test,unknown,en,Here is what happened. An unknown number sent me a message with a link. I did not open it.
+unknown-suspicious-text-3,unknown-suspicious-text,test,unknown,en,I am looking for help. An unknown number sent me a message with a link. I did not open it.
+unknown-suspicious-text-4,unknown-suspicious-text,test,unknown,en,I noticed it when I checked my records. An unknown number sent me a message with a link. I did not open it.
+unknown-card-or-upi-1,unknown-card-or-upi,test,unknown,en,My bank shows both a card charge and a UPI transfer. I cannot tell which is the incident.
+unknown-card-or-upi-2,unknown-card-or-upi,test,unknown,en,Here is what happened. My bank shows both a card charge and a UPI transfer. I cannot tell which is the incident.
+unknown-card-or-upi-3,unknown-card-or-upi,test,unknown,en,I am looking for help. My bank shows both a card charge and a UPI transfer. I cannot tell which is the incident.
+unknown-card-or-upi-4,unknown-card-or-upi,test,unknown,en,I noticed it when I checked my records. My bank shows both a card charge and a UPI transfer. I cannot tell which is the incident.
+unknown-investment-or-lender-1,unknown-investment-or-lender,test,unknown,en,The same app advertises trading profits and quick loans. I have not identified the source of the charge.
+unknown-investment-or-lender-2,unknown-investment-or-lender,test,unknown,en,Here is what happened. The same app advertises trading profits and quick loans. I have not identified the source of the charge.
+unknown-investment-or-lender-3,unknown-investment-or-lender,test,unknown,en,I am looking for help. The same app advertises trading profits and quick loans. I have not identified the source of the charge.
+unknown-investment-or-lender-4,unknown-investment-or-lender,test,unknown,en,I noticed it when I checked my records. The same app advertises trading profits and quick loans. I have not identified the source of the charge.
+unknown-account-warning-1,unknown-account-warning,test,unknown,en,"I got a warning about my account, but it did not mention a purchase or a transfer."
+unknown-account-warning-2,unknown-account-warning,test,unknown,en,"Here is what happened. I got a warning about my account, but it did not mention a purchase or a transfer."
+unknown-account-warning-3,unknown-account-warning,test,unknown,en,"I am looking for help. I got a warning about my account, but it did not mention a purchase or a transfer."
+unknown-account-warning-4,unknown-account-warning,test,unknown,en,"I noticed it when I checked my records. I got a warning about my account, but it did not mention a purchase or a transfer."
+unknown-refund-without-method-1,unknown-refund-without-method,test,unknown,en,"A seller offered a refund after a cancellation, but I do not know how it was supposed to arrive."
+unknown-refund-without-method-2,unknown-refund-without-method,test,unknown,en,"Here is what happened. A seller offered a refund after a cancellation, but I do not know how it was supposed to arrive."
+unknown-refund-without-method-3,unknown-refund-without-method,test,unknown,en,"I am looking for help. A seller offered a refund after a cancellation, but I do not know how it was supposed to arrive."
+unknown-refund-without-method-4,unknown-refund-without-method,test,unknown,en,"I noticed it when I checked my records. A seller offered a refund after a cancellation, but I do not know how it was supposed to arrive."

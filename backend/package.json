@@ -1,0 +1,9 @@
+{
+  "name": "fintrace-phase2-ocr",
+  "private": true,
+  "type": "module",
+  "dependencies": {
+    "@tesseract.js-data/eng": "1.0.0",
+    "tesseract.js": "6.0.1"
+  }
+}

@@ -1,0 +1,321 @@
+Language	భాష	भाषा
+Help	సహాయం	सहायता
+Assigned cases	కేటాయించిన కేసులు	आवंटित मामले
+Saved cases	భద్రపరిచిన కేసులు	सहेजे गए मामले
+Open administration	నిర్వహణ తెరవండి	प्रशासन खोलें
+Open assigned cases	కేటాయించిన కేసులు తెరవండి	आवंटित मामले खोलें
+Open a saved case	భద్రపరిచిన కేసును తెరవండి	सहेजा गया मामला खोलें
+Create account	ఖాతా సృష్టించండి	खाता बनाएँ
+Report the payment	చెల్లింపును నివేదించండి	भुगतान की रिपोर्ट करें
+Keep your receipt and messages	మీ రసీదు, సందేశాలను భద్రపరచండి	रसीद और संदेश संभालें
+UPI	UPI	UPI
+Card	కార్డు	कार्ड
+Loan app	రుణ యాప్	लोन ऐप
+Investment	పెట్టుబడి	निवेश
+For example, someone called claiming to be from a payment provider.	ఉదాహరణకు, చెల్లింపు సంస్థ నుంచి ఫోన్ చేస్తున్నామని ఎవరో చెప్పారు.	उदाहरण के लिए, किसी ने भुगतान कंपनी से होने का दावा करते हुए कॉल किया।
+For example, you noticed an unfamiliar charge. Include the merchant shown on your statement if you know it.	ఉదాహరణకు, తెలియని ఛార్జీ కనిపించింది. తెలిస్తే స్టేట్‌మెంట్‌లో ఉన్న వ్యాపారి పేరును రాయండి.	उदाहरण के लिए, कोई अनजान शुल्क दिखा। पता हो तो स्टेटमेंट में दिखा व्यापारी का नाम लिखें।
+For example, a loan app demanded an advance fee. Include its name and what it asked you to do.	ఉదాహరణకు, ఒక రుణ యాప్ ముందుగా రుసుము అడిగింది. యాప్ పేరు, ఏం చేయమన్నారో రాయండి.	उदाहरण के लिए, किसी लोन ऐप ने अग्रिम शुल्क माँगा। ऐप का नाम और उसकी माँग लिखें।
+For example, a group promised high returns. Include the platform name and what you were asked to pay.	ఉదాహరణకు, ఒక బృందం అధిక రాబడిని హామీ ఇచ్చింది. వేదిక పేరు, ఎంత చెల్లించమన్నారో రాయండి.	उदाहरण के लिए, किसी समूह ने बड़े रिटर्न का वादा किया। प्लेटफ़ॉर्म का नाम और माँगी गई राशि लिखें।
+I approved the payment	నేను చెల్లింపును ఆమోదించాను	मैंने भुगतान मंज़ूर किया
+I was tricked or misled into sending money.	మోసం చేసి నాతో డబ్బు పంపించారు.	मुझे गुमराह करके पैसे भेजने को कहा गया।
+I don’t recognize the payment	ఈ చెల్లింపు నాకు తెలియదు	मैं इस भुगतान को नहीं पहचानता
+The money left without my permission.	నా అనుమతి లేకుండా డబ్బు పోయింది.	मेरी अनुमति के बिना पैसे कट गए।
+No money was lost	డబ్బు నష్టం జరగలేదు	पैसे का नुकसान नहीं हुआ
+I received a suspicious request, call, or message.	నాకు అనుమానాస్పద అభ్యర్థన, కాల్ లేదా సందేశం వచ్చింది.	मुझे एक संदिग्ध अनुरोध, कॉल या संदेश मिला।
+What happened	ఏం జరిగింది	क्या हुआ
+Payment details	చెల్లింపు వివరాలు	भुगतान विवरण
+Review report	నివేదిక పరిశీలించండి	रिपोर्ट जाँचें
+What happened?	ఏం జరిగింది?	क्या हुआ?
+Add the payment details	చెల్లింపు వివరాలు జోడించండి	भुगतान विवरण जोड़ें
+Review your report	మీ నివేదికను పరిశీలించండి	अपनी रिपोर्ट जाँचें
+No loss reported	నష్టం నమోదు కాలేదు	नुकसान दर्ज नहीं है
+Not provided	ఇవ్వలేదు	नहीं दिया गया
+Creating…	సృష్టిస్తోంది…	बन रहा है…
+Create case	కేసు సృష్టించండి	मामला बनाएँ
+Continue	కొనసాగించండి	जारी रखें
+Signed in as {email}.	{email}తో సైన్ ఇన్ చేశారు.	{email} से साइन इन हैं।
+Open a case you created in this browser. Sign in to save cases to an account.	ఈ బ్రౌజర్‌లో సృష్టించిన కేసు తెరవండి. ఖాతాలో కేసులను భద్రపరచడానికి సైన్ ఇన్ చేయండి.	इस ब्राउज़र में बनाया मामला खोलें। खाते में मामले सहेजने के लिए साइन इन करें।
+Cases will appear here when an administrator assigns them to you.	నిర్వాహకుడు కేటాయించిన తర్వాత కేసులు ఇక్కడ కనిపిస్తాయి.	प्रशासक के आवंटित करने पर मामले यहाँ दिखेंगे।
+Once you report an incident, you can reopen it here.	సంఘటనను నివేదించిన తర్వాత ఇక్కడ తిరిగి తెరవవచ్చు.	घटना की रिपोर्ट करने के बाद उसे यहाँ दोबारा खोल सकते हैं।
+{type} case {id}	{type} కేసు {id}	{type} मामला {id}
+Response plan	కార్యాచరణ ప్రణాళిక	कार्रवाई योजना
+Complaint draft	ఫిర్యాదు ముసాయిదా	शिकायत का मसौदा
+Evidence vault	ఆధారాల భాండాగారం	सबूत भंडार
+Activity	కార్యకలాపాలు	गतिविधि
+Mark {step} complete	దశను పూర్తయిందని గుర్తించండి: {step}	इस चरण को पूरा चिह्नित करें: {step}
+Mark complete	పూర్తయిందని గుర్తించండి	पूरा चिह्नित करें
+Completed	పూర్తయింది	पूरा हुआ
+Saving and scanning…	భద్రపరచి స్కాన్ చేస్తోంది…	सहेजा और स्कैन किया जा रहा है…
+Save and scan evidence	ఆధారం భద్రపరచి స్కాన్ చేయండి	सबूत सहेजें और स्कैन करें
+The PDF lists {count} file with its upload timestamp and SHA-256 hash.	PDFలో {count} ఫైలు, అప్‌లోడ్ సమయం, SHA-256 హ్యాష్ ఉంటాయి.	PDF में {count} फ़ाइल, उसका अपलोड समय और SHA-256 हैश है।
+The PDF lists {count} files with their upload timestamps and SHA-256 hashes.	PDFలో {count} ఫైళ్లు, వాటి అప్‌లోడ్ సమయాలు, SHA-256 హ్యాష్‌లు ఉంటాయి.	PDF में {count} फ़ाइलें और उनके अपलोड समय व SHA-256 हैश हैं।
+Upload at least one file to download the evidence index.	ఆధారాల సూచిక కోసం కనీసం ఒక ఫైలు అప్‌లోడ్ చేయండి.	सबूतों की सूची डाउनलोड करने के लिए कम से कम एक फ़ाइल अपलोड करें।
+{done} of {total}	{total}లో {done}	{total} में से {done}
+Create your account	మీ ఖాతాను సృష్టించండి	अपना खाता बनाएँ
+Sign in to FINTRACE	FINTRACEలో సైన్ ఇన్ చేయండి	FINTRACE में साइन इन करें
+Save a case to your account so you can reopen it from another browser.	మరో బ్రౌజర్‌లో తెరవడానికి కేసును ఖాతాలో భద్రపరచండి.	मामला अपने खाते में सहेजें ताकि दूसरे ब्राउज़र से खोल सकें।
+Use your Phase 2 account to reopen your saved cases.	భద్రపరిచిన కేసులను తెరవడానికి ఫేజ్ 2 ఖాతాను ఉపయోగించండి.	सहेजे गए मामले खोलने के लिए फ़ेज़ 2 खाते का इस्तेमाल करें।
+Please wait…	దయచేసి వేచి ఉండండి…	कृपया प्रतीक्षा करें…
+Already have an account?	ఇప్పటికే ఖాతా ఉందా?	पहले से खाता है?
+New to FINTRACE?	FINTRACEకు కొత్తగా వచ్చారా?	FINTRACE में नए हैं?
+Measured on {count} synthetic receipts and statements with known answers.	సమాధానాలు తెలిసిన {count} కల్పిత రసీదులు, స్టేట్‌మెంట్లపై కొలిచాం.	ज्ञात उत्तर वाली {count} कृत्रिम रसीदों और स्टेटमेंट पर मापा गया।
+{done} of {total} fields matched	{total} వివరాల్లో {done} సరిపోయాయి	{total} में से {done} फ़ील्ड मेल खाए
+{done} / {total} matched	{total}లో {done} సరిపోయాయి	{total} में से {done} मेल खाए
+UTR or reference	UTR లేదా రిఫరెన్స్	UTR या संदर्भ
+Document or receipt ID	పత్రం లేదా రసీదు ID	दस्तावेज़ या रसीद ID
+UPI transaction ID	UPI లావాదేవీ ID	UPI लेनदेन ID
+Payment app transaction ID	చెల్లింపు యాప్ లావాదేవీ ID	भुगतान ऐप की लेनदेन ID
+Recipient name	డబ్బు అందుకున్న వారి పేరు	प्राप्तकर्ता का नाम
+Sender name	పంపిన వారి పేరు	प्रेषक का नाम
+Bank name	బ్యాంకు పేరు	बैंक का नाम
+Transaction date	లావాదేవీ తేదీ	लेनदेन की तारीख
+Transaction time	లావాదేవీ సమయం	लेनदेन का समय
+Payment status	చెల్లింపు స్థితి	भुगतान की स्थिति
+Payment application	చెల్లింపు యాప్	भुगतान ऐप
+{amount} (check the currency on your receipt)	{amount} (రసీదులో కరెన్సీ చూడండి)	{amount} (रसीद पर मुद्रा जाँचें)
+Scanned the first {count} pages	మొదటి {count} పేజీలు స్కాన్ చేశాం	पहले {count} पृष्ठ स्कैन हुए
+Scanned {count} page	{count} పేజీని స్కాన్ చేశాం	{count} पृष्ठ स्कैन हुआ
+Scanned {count} pages	{count} పేజీలు స్కాన్ చేశాం	{count} पृष्ठ स्कैन हुए
+ in {time} s	 ({time} సెకన్లు)	 ({time} सेकंड)
+Not detected	గుర్తించలేదు	नहीं मिला
+The scan couldn’t finish. Your original file is saved.	స్కాన్ పూర్తి కాలేదు. అసలు ఫైలు భద్రపరిచాం.	स्कैन पूरा नहीं हुआ। मूल फ़ाइल सहेजी गई है।
+This file hasn’t been scanned yet.	ఈ ఫైలు ఇంకా స్కాన్ కాలేదు.	इस फ़ाइल को अभी स्कैन नहीं किया गया है।
+no reference	రిఫరెన్స్ లేదు	कोई संदर्भ नहीं
+no amount	మొత్తం లేదు	कोई राशि नहीं
+Compare the OCR results with the original and correct them before saving.	OCR ఫలితాలను అసలు ఫైలుతో పోల్చి భద్రపరిచే ముందు సరిచేయండి.	सहेजने से पहले OCR परिणाम मूल फ़ाइल से मिलाकर सुधारें।
+Enter the details you can confirm from the original.	అసలు ఫైలులో మీరు ధృవీకరించగల వివరాలు నమోదు చేయండి.	मूल फ़ाइल से पुष्टि किए जा सकने वाले विवरण भरें।
+Review suggestions	సూచనలను పరిశీలించండి	सुझाव जाँचें
+Enter details manually	వివరాలను మీరే నమోదు చేయండి	विवरण खुद भरें
+Rescan file	మళ్లీ స్కాన్ చేయండి	फ़ाइल फिर स्कैन करें
+Retry scan	స్కాన్ మళ్లీ ప్రయత్నించండి	स्कैन फिर आज़माएँ
+Scan for payment details	చెల్లింపు వివరాల కోసం స్కాన్ చేయండి	भुगतान विवरण के लिए स्कैन करें
+Pending	పెండింగ్‌లో ఉంది	लंबित
+Successful	విజయవంతం	सफल
+Failed	విఫలమైంది	विफल
+Declined	తిరస్కరించబడింది	अस्वीकृत
+Refunded	తిరిగి చెల్లించారు	राशि लौटा दी गई
+Processing	ప్రాసెస్ అవుతోంది	प्रक्रिया में
+Cancelled	రద్దయింది	रद्द
+Open	తెరిచి ఉంది	खुला
+In progress	కొనసాగుతోంది	प्रगति में
+Awaiting response	జవాబు కోసం వేచి ఉంది	जवाब की प्रतीक्षा
+Closed	మూసివేశారు	बंद
+0–7 days	0–7 రోజులు	0–7 दिन
+8–30 days	8–30 రోజులు	8–30 दिन
+Over 30 days	30 రోజులకు పైగా	30 दिन से अधिक
+Common payees	పలుమార్లు కనిపించిన గ్రహీతలు	बार-बार दिखे प्राप्तकर्ता
+Common apps or platforms	పలుమార్లు కనిపించిన యాప్‌లు లేదా వేదికలు	बार-बार दिखे ऐप या प्लेटफ़ॉर्म
+{count} cases	{count} కేసులు	{count} मामले
+Status update	స్థితి మార్పు	स्थिति में बदलाव
+Bank response	బ్యాంకు జవాబు	बैंक का जवाब
+Police response	పోలీసు జవాబు	पुलिस का जवाब
+Status changed to Open	స్థితి తెరిచి ఉంది అని మారింది	स्थिति खुला में बदली
+Status changed to In progress	స్థితి కొనసాగుతోంది అని మారింది	स्थिति प्रगति में बदली
+Status changed to Awaiting response	స్థితి జవాబు కోసం వేచి ఉంది అని మారింది	स्थिति जवाब की प्रतीक्षा में बदली
+Status changed to Closed	స్థితి మూసివేశారు అని మారింది	स्थिति बंद में बदली
+Case details saved.	కేసు వివరాలు భద్రపడ్డాయి.	मामले का विवरण सहेजा गया।
+Follow-up saved.	ఫాలో-అప్ భద్రపడ్డది.	अनुवर्ती कार्रवाई सहेजी गई।
+Response logged.	జవాబు నమోదైంది.	जवाब दर्ज हुआ।
+Assistance note saved.	సహాయ గమనిక భద్రపడ్డది.	सहायता नोट सहेजा गया।
+Follow-up completed.	ఫాలో-అప్ పూర్తయింది.	अनुवर्ती कार्रवाई पूरी हुई।
+Follow-up reopened.	ఫాలో-అప్ మళ్లీ తెరిచాం.	अनुवर्ती कार्रवाई फिर खोली गई।
+Complaint draft saved.	ఫిర్యాదు ముసాయిదా భద్రపడ్డది.	शिकायत का मसौदा सहेजा गया।
+Draft copied.	ముసాయిదా కాపీ అయింది.	मसौदा कॉपी हुआ।
+Payment details saved.	చెల్లింపు వివరాలు భద్రపడ్డాయి.	भुगतान विवरण सहेजे गए।
+Original file saved. Check its scan results under Uploaded files.	అసలు ఫైలు భద్రపడ్డది. అప్‌లోడ్ చేసిన ఫైళ్లలో స్కాన్ ఫలితాలు చూడండి.	मूल फ़ाइल सहेजी गई। अपलोड की गई फ़ाइलों में स्कैन परिणाम देखें।
+Moved {count} case to your account.	మీ ఖాతాకు {count} కేసు తరలించాం.	{count} मामला आपके खाते में लाया गया।
+Moved {count} cases to your account.	మీ ఖాతాకు {count} కేసులు తరలించాం.	{count} मामले आपके खाते में लाए गए।
+No browser cases could be moved.	బ్రౌజర్ కేసులు తరలించలేకపోయాం.	ब्राउज़र से कोई मामला नहीं लाया जा सका।
+This browser couldn’t save access to the case. Keep this tab open.	ఈ బ్రౌజర్ కేసుకు ప్రాప్యతను భద్రపరచలేకపోయింది. ఈ ట్యాబ్ తెరిచి ఉంచండి.	ब्राउज़र मामले की पहुँच सहेज नहीं पाया। यह टैब खुला रखें।
+Your session expired. Sign in to reopen your cases.	సెషన్ గడువు ముగిసింది. కేసులు తెరవడానికి మళ్లీ సైన్ ఇన్ చేయండి.	सत्र समाप्त हुआ। मामले खोलने के लिए फिर साइन इन करें।
+Your session expired. Sign in to continue.	సెషన్ గడువు ముగిసింది. కొనసాగడానికి సైన్ ఇన్ చేయండి.	सत्र समाप्त हुआ। जारी रखने के लिए साइन इन करें।
+FINTRACE couldn’t connect. Try again in a moment.	FINTRACE కనెక్ట్ కాలేదు. కాసేపట్లో మళ్లీ ప్రయత్నించండి.	FINTRACE कनेक्ट नहीं हो सका। थोड़ी देर में फिर कोशिश करें।
+FINTRACE couldn’t complete the request. Try again.	FINTRACE అభ్యర్థన పూర్తి చేయలేకపోయింది. మళ్లీ ప్రయత్నించండి.	FINTRACE अनुरोध पूरा नहीं कर सका। फिर कोशिश करें।
+FINTRACE couldn’t complete the request.	FINTRACE అభ్యర్థన పూర్తి చేయలేకపోయింది.	FINTRACE अनुरोध पूरा नहीं कर सका।
+Check the form details and try again.	ఫారమ్ వివరాలు పరిశీలించి మళ్లీ ప్రయత్నించండి.	फ़ॉर्म का विवरण जाँचकर फिर कोशिश करें।
+Sign in to continue.	కొనసాగడానికి సైన్ ఇన్ చేయండి.	जारी रखने के लिए साइन इन करें।
+An account already uses this email. Sign in to continue.	ఈ ఈమెయిల్‌తో ఇప్పటికే ఖాతా ఉంది. కొనసాగడానికి సైన్ ఇన్ చేయండి.	इस ईमेल से पहले से खाता है। जारी रखने के लिए साइन इन करें।
+That email and password don’t match.	ఈమెయిల్, పాస్‌వర్డ్ సరిపోలలేదు.	ईमेल और पासवर्ड मेल नहीं खाते।
+Rate limit exceeded. Try again later.	అభ్యర్థనల పరిమితి దాటింది. కాసేపటి తర్వాత ప్రయత్నించండి.	अनुरोध सीमा पार हो गई। थोड़ी देर बाद कोशिश करें।
+Choose a file that is 5 MB or smaller.	5 MB లేదా అంతకంటే తక్కువ ఫైలును ఎంచుకోండి.	5 MB या इससे कम की फ़ाइल चुनें।
+Remove any OTPs, PINs, CVVs, or passwords before saving.	భద్రపరిచే ముందు OTP, PIN, CVV, పాస్‌వర్డ్‌లను తొలగించండి.	सहेजने से पहले OTP, PIN, CVV और पासवर्ड हटा दें।
+Sign in or reopen a case saved in this browser.	సైన్ ఇన్ చేయండి లేదా ఈ బ్రౌజర్‌లో భద్రపరిచిన కేసు తెరవండి.	साइन इन करें या इस ब्राउज़र में सहेजा मामला फिर खोलें।
+Your role does not permit this action.	ఈ చర్యకు మీ పాత్రకు అనుమతి లేదు.	आपकी भूमिका इस कार्रवाई की अनुमति नहीं देती।
+Evidence access has not been granted for this case.	ఈ కేసు ఆధారాలను చూడటానికి అనుమతి లేదు.	इस मामले के सबूतों की पहुँच नहीं दी गई है।
+This case is unavailable.	ఈ కేసు అందుబాటులో లేదు.	यह मामला उपलब्ध नहीं है।
+Enter the date the transaction occurred.	లావాదేవీ జరిగిన తేదీ నమోదు చేయండి.	लेनदेन की तारीख भरें।
+Leave the amount blank for an incident with no reported loss.	నష్టం లేని సంఘటనకు మొత్తాన్ని ఖాళీగా ఉంచండి.	जिस घटना में नुकसान नहीं हुआ, उसमें राशि खाली रखें।
+Another administrator must update your role.	మరో నిర్వాహకుడు మీ పాత్రను మార్చాలి.	आपकी भूमिका कोई दूसरा प्रशासक बदलेगा।
+Account not found.	ఖాతా కనబడలేదు.	खाता नहीं मिला।
+Account-owned case not found.	ఖాతాకు చెందిన కేసు కనబడలేదు.	खाते से जुड़ा मामला नहीं मिला।
+Select an account with the helper role.	సహాయకుడి పాత్ర ఉన్న ఖాతాను ఎంచుకోండి.	सहायक भूमिका वाला खाता चुनें।
+Choose an end after the start.	ప్రారంభం తర్వాత ఉన్న ముగింపు తేదీని ఎంచుకోండి.	शुरुआत के बाद की अंतिम तारीख चुनें।
+Follow-up not found.	ఫాలో-అప్ కనబడలేదు.	अनुवर्ती कार्रवाई नहीं मिली।
+Enter the date you received the response.	జవాబు అందిన తేదీ నమోదు చేయండి.	जवाब मिलने की तारीख भरें।
+This step is not part of the case.	ఈ దశ కేసులో భాగం కాదు.	यह चरण मामले का हिस्सा नहीं है।
+Choose a PNG, JPEG, WebP, or PDF file.	PNG, JPEG, WebP లేదా PDF ఫైలును ఎంచుకోండి.	PNG, JPEG, WebP या PDF फ़ाइल चुनें।
+This file is damaged or uses an unsupported format.	ఫైలు పాడైంది లేదా ఈ ఫార్మాట్‌కు మద్దతు లేదు.	फ़ाइल क्षतिग्रस्त है या उसका फ़ॉर्मैट समर्थित नहीं है।
+Use a filename without a folder path.	ఫోల్డర్ పాత్ లేని ఫైలు పేరును వాడండి.	फ़ोल्डर पथ के बिना फ़ाइल नाम इस्तेमाल करें।
+The scan couldn’t finish. Try again in a moment.	స్కాన్ పూర్తి కాలేదు. కాసేపట్లో మళ్లీ ప్రయత్నించండి.	स्कैन पूरा नहीं हुआ। थोड़ी देर में फिर कोशिश करें।
+Evidence file not found.	ఆధార ఫైలు కనబడలేదు.	सबूत की फ़ाइल नहीं मिली।
+Change saved.	మార్పు భద్రపడ్డది.	बदलाव सहेजा गया।
+Audit events	ఆడిట్ సంఘటనలు	ऑडिट की घटनाएँ
+Timestamp (UTC)	సమయం (UTC)	समय (UTC)
+User ID	వినియోగదారు ID	उपयोगकर्ता ID
+Role	పాత్ర	भूमिका
+Resource	వనరు	संसाधन
+Result	ఫలితం	परिणाम
+Anonymous	పేరు తెలియదు	अनाम
+victim	బాధితుడు	पीड़ित
+helper	సహాయకుడు	सहायक
+admin	నిర్వాహకుడు	प्रशासक
+anonymous	పేరు తెలియదు	अनाम
+account	ఖాతా	खाता
+evidence	ఆధారం	सबूत
+audit	ఆడిట్	ऑडिट
+api	API	API
+success	విజయం	सफल
+failure	వైఫల్యం	विफल
+admin_bootstrapped	మొదటి నిర్వాహకుడిని ఏర్పాటు చేశారు	पहला प्रशासक बनाया गया
+admin_users_viewed	వినియోగదారుల జాబితా చూశారు	उपयोगकर्ताओं की सूची देखी गई
+admin_cases_viewed	కేసుల జాబితా చూశారు	मामलों की सूची देखी गई
+admin_audit_viewed	ఆడిట్ చూశారు	ऑडिट देखा गया
+login_succeeded	సైన్ ఇన్ విజయవంతం	साइन इन सफल
+login_failed	సైన్ ఇన్ విఫలమైంది	साइन इन विफल
+case_created	కేసు సృష్టించారు	मामला बनाया गया
+case_status_changed	కేసు స్థితి మార్చారు	मामले की स्थिति बदली
+case_closed	కేసు మూసివేశారు	मामला बंद किया गया
+evidence_uploaded	ఆధారం అప్‌లోడ్ చేశారు	सबूत अपलोड किया गया
+evidence_downloaded	ఆధారం డౌన్‌లోడ్ చేశారు	सबूत डाउनलोड किया गया
+evidence_index_downloaded	ఆధారాల సూచిక డౌన్‌లోడ్ చేశారు	सबूतों की सूची डाउनलोड की गई
+helper_assigned	సహాయకుడిని కేటాయించారు	सहायक आवंटित किया गया
+helper_unassigned	సహాయకుడి కేటాయింపు తొలగించారు	सहायक का आवंटन हटाया गया
+helper_note_added	సహాయ గమనిక జోడించారు	सहायता नोट जोड़ा गया
+user_role_changed	వినియోగదారు పాత్ర మార్చారు	उपयोगकर्ता की भूमिका बदली
+access_denied	ప్రాప్యత నిరాకరించారు	पहुँच अस्वीकृत
+Listen to the first action	మొదటి చర్యను వినండి	पहली कार्रवाई सुनें
+Listen slowly	నెమ్మదిగా వినండి	धीरे सुनें
+Read the spoken instruction	వినిపించే సూచనను చదవండి	बोला गया निर्देश पढ़ें
+Stop audio	ఆడియో ఆపండి	ऑडियो रोकें
+Audio could not play. The first action is shown below.	ఆడియో ప్లే కాలేదు. మొదటి చర్య కింద కనిపిస్తుంది.	ऑडियो नहीं चल सका। पहली कार्रवाई नीचे दी गई है।
+Welcome to FINTRACE	FINTRACEకు స్వాగతం	FINTRACE में आपका स्वागत है
+Step {step} of {total}	{total}లో {step}వ దశ	{total} में से चरण {step}
+Skip guide	మార్గదర్శిని దాటవేయండి	मार्गदर्शिका छोड़ें
+Finish	ముగించండి	समाप्त करें
+Choose the fraud type and tell us what happened.	మోసం రకాన్ని ఎంచుకుని ఏం జరిగిందో చెప్పండి.	धोखाधड़ी का प्रकार चुनें और बताएं क्या हुआ।
+Open your response plan and listen to the first action.	కార్యాచరణ ప్రణాళిక తెరిచి మొదటి చర్యను వినండి.	कार्रवाई योजना खोलें और पहली कार्रवाई सुनें।
+Save your evidence and review the draft	ఆధారాలను భద్రపరచి ముసాయిదాను పరిశీలించండి	सबूत सहेजें और मसौदा जाँचें
+Upload a receipt or statement, check the scan, and edit your complaint draft.	రసీదు లేదా స్టేట్‌మెంట్ అప్‌లోడ్ చేసి స్కాన్ పరిశీలించండి. ఫిర్యాదు ముసాయిదాను సవరించండి.	रसीद या स्टेटमेंट अपलोड करें, स्कैन जाँचें और शिकायत का मसौदा संपादित करें।
+Track follow-ups	ఫాలో-అప్‌లను ట్రాక్ చేయండి	अनुवर्ती कार्रवाई पर नज़र रखें
+Save replies and follow-up dates until the case is closed.	కేసు ముగిసే వరకు జవాబులు, ఫాలో-అప్ తేదీలను భద్రపరచండి.	मामला बंद होने तक जवाब और अनुवर्ती तारीखें सहेजें।
+Not sure which fraud type to choose?	ఏ మోసం రకాన్ని ఎంచుకోవాలో తెలియదా?	समझ नहीं आ रहा कि धोखाधड़ी का कौन-सा प्रकार चुनें?
+Write at least 10 characters in English for a suggestion. Leave out passwords, PINs, and account numbers.	సూచన కోసం ఆంగ్లంలో కనీసం 10 అక్షరాలు రాయండి. పాస్‌వర్డ్‌లు, PINలు, ఖాతా నంబర్లు రాయవద్దు.	सुझाव के लिए अंग्रेज़ी में कम से कम 10 अक्षर लिखें। पासवर्ड, PIN और खाता नंबर न लिखें।
+Checking description…	వివరణను పరిశీలిస్తోంది…	विवरण की जाँच हो रही है…
+Suggest fraud type	మోసం రకాన్ని సూచించండి	धोखाधड़ी का प्रकार सुझाएँ
+Selected type: {type}	ఎంచుకున్న రకం: {type}	चुना गया प्रकार: {type}
+Suggested type: {type}	సూచించిన రకం: {type}	सुझाया गया प्रकार: {type}
+Use this type	ఈ రకాన్ని ఎంచుకోండి	यह प्रकार चुनें
+Suggestions currently use English descriptions. Choose the fraud type manually.	ప్రస్తుతం సూచనలు ఆంగ్ల వివరణలపై పనిచేస్తాయి. మోసం రకాన్ని మీరే ఎంచుకోండి.	सुझाव अभी अंग्रेज़ी विवरण पर काम करते हैं। धोखाधड़ी का प्रकार खुद चुनें।
+There is not enough information to suggest a type. Choose the type that fits best.	రకాన్ని సూచించడానికి సమాచారం సరిపోలేదు. సరిపోయే రకాన్ని మీరే ఎంచుకోండి.	प्रकार सुझाने के लिए पर्याप्त जानकारी नहीं है। सबसे उपयुक्त प्रकार चुनें।
+Fraud type benchmark	మోసం రకం పనితీరు పరీక్ష	धोखाधड़ी प्रकार का प्रदर्शन परीक्षण
+Synthetic test accuracy	కల్పిత పరీక్షలో ఖచ్చితత్వం	कृत्रिम परीक्षण की सटीकता
+Correct suggestions shown	సరిగ్గా చూపిన సూచనలు	दिखाए गए सही सुझाव
+Ambiguous reports left for user review	వినియోగదారు పరిశీలనకు వదిలిన అస్పష్ట నివేదికలు	उपयोगकर्ता की समीक्षा के लिए छोड़ी गई अस्पष्ट रिपोर्टें
+Suggestions are unavailable. Choose a fraud type to continue.	సూచనలు అందుబాటులో లేవు. కొనసాగడానికి మోసం రకాన్ని ఎంచుకోండి.	सुझाव उपलब्ध नहीं हैं। जारी रखने के लिए धोखाधड़ी का प्रकार चुनें।
+Step {step}	{step}వ దశ	चरण {step}
+Close guide	మార్గదర్శిని మూసివేయండి	निर्देश बंद करें
+Listen to this step	ఈ దశను వినండి	यह चरण सुनें
+Audio could not play. The steps are written below.	ఆడియో ప్లే కాలేదు. కింద ఉన్న దశలను చదవండి.	ऑडियो नहीं चल सका। चरण नीचे लिखे हैं।
+Open evidence vault	ఆధారాల భాండాగారం తెరవండి	सबूत भंडार खोलें
+Open complaint draft	ఫిర్యాదు ముసాయిదా తెరవండి	शिकायत का मसौदा खोलें
+Complaint channels	ఫిర్యాదు మార్గాలు	शिकायत के विकल्प
+Complaint destinations	ఎవరికి ఫిర్యాదు చేయాలి	किसे शिकायत भेजें
+Bank or payment provider	బ్యాంకు లేదా చెల్లింపు సంస్థ	बैंक या भुगतान सेवा
+Cybercrime police	సైబర్ క్రైమ్ పోలీసులు	साइबर अपराध पुलिस
+RBI Ombudsman	ఆర్‌బీఐ అంబుడ్స్‌మన్	आरबीआई लोकपाल
+More information requested	మరింత సమాచారం కోరారు	अधिक जानकारी माँगी गई
+Still unresolved	ఇంకా పరిష్కారం కాలేదు	समस्या अभी भी हल नहीं हुई
+Resolved	పరిష్కరించబడింది	समस्या हल हुई
+Use your bank or payment provider’s official complaint channel. Report the disputed payment and keep its acknowledgement.	మీ బ్యాంకు లేదా చెల్లింపు సంస్థ అధికారిక ఫిర్యాదు మార్గాన్ని వాడండి. సందేహాస్పద చెల్లింపు గురించి తెలిపి, ఫిర్యాదు రసీదును భద్రపరచుకోండి.	अपने बैंक या भुगतान सेवा के आधिकारिक शिकायत माध्यम का उपयोग करें। विवादित भुगतान की जानकारी दें और पावती सँभालकर रखें।
+Have the payment date, amount, transaction reference and receipt ready.	చెల్లింపు తేదీ, మొత్తం, లావాదేవీ నంబరు, రసీదును సిద్ధంగా ఉంచుకోండి.	भुगतान की तारीख, रकम, लेनदेन संख्या और रसीद तैयार रखें।
+For urgent financial cyber fraud, report promptly through 1930 or the national cybercrime portal.	ఆర్థిక సైబర్ మోసం జరిగితే వెంటనే 1930కి కాల్ చేయండి లేదా జాతీయ సైబర్ క్రైమ్ పోర్టల్‌లో ఫిర్యాదు చేయండి.	आर्थिक साइबर धोखाधड़ी होने पर तुरंत 1930 पर कॉल करें या राष्ट्रीय साइबर अपराध पोर्टल पर शिकायत करें।
+Keep the acknowledgement number so you can check the status later.	స్థితిని తర్వాత చూసుకోవడానికి ఫిర్యాదు రసీదు నంబరును దాచుకోండి.	बाद में स्थिति देखने के लिए पावती संख्या सँभालकर रखें।
+Use RBI CMS for an eligible complaint about a regulated provider. Start with the complaint you made to that provider.	నియంత్రిత సంస్థపై అర్హమైన ఫిర్యాదుకు ఆర్‌బీఐ CMS వాడండి. ముందుగా ఆ సంస్థకు ఇచ్చిన ఫిర్యాదు వివరాలు సిద్ధం చేసుకోండి.	विनियमित सेवा प्रदाता की पात्र शिकायत के लिए आरबीआई CMS का उपयोग करें। उस प्रदाता को दी गई शिकायत से शुरुआत करें।
+Keep your bank complaint number, the date it was received, and its reply if you received one.	బ్యాంకు ఫిర్యాదు నంబరు, బ్యాంకు అందుకున్న తేదీ, వచ్చిన సమాధానాన్ని భద్రపరచండి.	बैंक शिकायत संख्या, बैंक को शिकायत मिलने की तारीख और मिला हुआ जवाब सँभालकर रखें।
+Please review the disputed payment and give me a complaint reference and written response.	దయచేసి ఈ చెల్లింపును పరిశీలించి, ఫిర్యాదు నంబరు మరియు రాతపూర్వక సమాధానం ఇవ్వండి.	कृपया विवादित भुगतान की जाँच करें और शिकायत संख्या व लिखित जवाब दें।
+Please record this incident and provide an acknowledgement so I can track the report.	దయచేసి ఈ ఘటనను నమోదు చేసి, దాని స్థితిని చూసుకోవడానికి ఫిర్యాదు రసీదు ఇవ్వండి.	कृपया इस घटना को दर्ज करें और स्थिति देखने के लिए पावती दें।
+Please review my complaint about the provider’s handling of the matter described below.	క్రింద తెలిపిన విషయాన్ని సంస్థ పరిష్కరించిన తీరుపై నా ఫిర్యాదును పరిశీలించండి.	कृपया नीचे बताए गए मामले में सेवा प्रदाता की कार्रवाई से जुड़ी मेरी शिकायत की समीक्षा करें।
+Report a suspicious call, message, or account using the official Report Suspect form.	అనుమానాస్పద కాల్, సందేశం లేదా ఖాతాను అధికారిక Report Suspect ఫారమ్‌లో తెలియజేయండి.	संदिग्ध कॉल, संदेश या खाते की सूचना आधिकारिक Report Suspect फ़ॉर्म से दें।
+Open Report Suspect form	Report Suspect ఫారమ్ తెరవండి	Report Suspect फ़ॉर्म खोलें
+Earlier bank complaint: {reference} · {date}	మునుపటి బ్యాంకు ఫిర్యాదు: {reference} · {date}	बैंक को दी गई शिकायत: {reference} · {date}
+Bank complaint on record: {reference}	నమోదైన బ్యాంకు ఫిర్యాదు: {reference}	दर्ज बैंक शिकायत: {reference}
+Record your bank complaint acknowledgement first to prepare the RBI packet.	ఆర్‌బీఐ ఫిర్యాదును సిద్ధం చేయడానికి ముందుగా బ్యాంకు ఫిర్యాదు రసీదు వివరాలు నమోదు చేయండి.	आरबीआई शिकायत तैयार करने के लिए पहले बैंक शिकायत की पावती दर्ज करें।
+Copy complaint packet	ఫిర్యాదు వివరాలను కాపీ చేయండి	शिकायत का विवरण कॉपी करें
+Complaint copied.	ఫిర్యాదు వివరాలు కాపీ అయ్యాయి.	शिकायत की जानकारी कॉपी हो गई।
+Complaint acknowledgement	ఫిర్యాదు రసీదు	शिकायत की पावती
+Complaint reference	ఫిర్యాదు నంబరు	शिकायत संख्या
+Date the organization received it	సంస్థ ఫిర్యాదు అందుకున్న తేదీ	संस्था को शिकायत मिलने की तारीख
+Save acknowledgement	రసీదు వివరాలను భద్రపరచండి	पावती सहेजें
+Complaint acknowledgement saved.	ఫిర్యాదు రసీదు వివరాలు భద్రపడ్డాయి.	शिकायत की पावती सहेजी गई।
+Complaint reply saved.	ఫిర్యాదు సమాధానం భద్రపడింది.	शिकायत का जवाब सहेजा गया।
+Reply and next action	సమాధానం మరియు తదుపరి చర్య	जवाब और अगला कदम
+Awaiting reply	సమాధానం కోసం ఎదురుచూస్తోంది	जवाब का इंतज़ार है
+Gather what was requested and send it through the same official channel.	అడిగిన సమాచారాన్ని సిద్ధం చేసి అదే అధికారిక మార్గంలో పంపండి.	माँगी गई जानकारी तैयार करें और उसी आधिकारिक माध्यम से भेजें।
+Review RBI escalation	ఆర్‌బీఐకి ఫిర్యాదు చేసే విధానం చూడండి	आरबीआई में शिकायत भेजने की प्रक्रिया देखें
+Check the actual outcome before closing the case.	కేసును మూసే ముందు అసలు ఫలితాన్ని నిర్ధారించుకోండి.	मामला बंद करने से पहले वास्तविक नतीजा जाँचें।
+Reply outcome	సమాధానం ఫలితం	जवाब का नतीजा
+Fictional practice request	ఊహాత్మక సాధన ఫిర్యాదు	काल्पनिक अभ्यास अनुरोध
+Practice uses a separate sample. Your case details and files stay private.	సాధన కోసం ప్రత్యేక నమూనా వాడతాం. మీ కేసు వివరాలు, ఫైళ్లు గోప్యంగా ఉంటాయి.	अभ्यास के लिए अलग नमूना इस्तेमाल होता है। आपके मामले का विवरण और फ़ाइलें निजी रहती हैं।
+Start practice request	సాధన ఫిర్యాదు ప్రారంభించండి	अभ्यास अनुरोध शुरू करें
+Check practice reply	సాధన సమాధానం చూడండి	अभ्यास का जवाब देखें
+Fictional practice request created.	ఊహాత్మక సాధన ఫిర్యాదు సిద్ధమైంది.	काल्पनिक अभ्यास अनुरोध बन गया।
+Bank practice inbox	బ్యాంకు సాధన ఇన్‌బాక్స్	बैंक अभ्यास इनबॉक्स
+Cybercrime practice inbox	సైబర్ క్రైమ్ సాధన ఇన్‌బాక్స్	साइबर अपराध अभ्यास इनबॉक्स
+RBI practice inbox	ఆర్‌బీఐ సాధన ఇన్‌బాక్స్	आरबीआई अभ्यास इनबॉक्स
+Review a fictional disputed payment and choose a bank reply.	ఊహాత్మక చెల్లింపు వివాదాన్ని చూసి బ్యాంకు సమాధానాన్ని ఎంచుకోండి.	काल्पनिक भुगतान विवाद देखें और बैंक का जवाब चुनें।
+Review a fictional incident report and choose a police reply.	ఊహాత్మక ఘటన ఫిర్యాదును చూసి పోలీసుల సమాధానాన్ని ఎంచుకోండి.	काल्पनिक घटना की रिपोर्ट देखें और पुलिस का जवाब चुनें।
+Review a fictional escalation after a bank complaint and choose a reply.	బ్యాంకు ఫిర్యాదు తర్వాత వచ్చిన ఊహాత్మక కేసును చూడండి, సమాధానాన్ని ఎంచుకోండి.	बैंक शिकायत के बाद आया काल्पनिक मामला देखें और जवाब चुनें।
+Sample case: A person disputed a fictional ₹750 UPI payment. Choose a reply about the dispute.	నమూనా కేసు: ఒకరు ఊహాత్మక ₹750 యూపీఐ చెల్లింపుపై ఫిర్యాదు చేశారు. ఈ వివాదానికి సమాధానాన్ని ఎంచుకోండి.	नमूना मामला: किसी ने ₹750 के काल्पनिक यूपीआई भुगतान पर आपत्ति की। विवाद के बारे में जवाब चुनें।
+Sample case: A caller impersonated a payment support agent. Choose a reply about the fictional incident.	నమూనా కేసు: ఫోన్ చేసిన వ్యక్తి చెల్లింపు సేవా సిబ్బందిగా నటించారు. ఈ ఊహాత్మక ఘటనకు సమాధానం ఎంచుకోండి.	नमूना मामला: कॉल करने वाले ने खुद को भुगतान सेवा का कर्मचारी बताया। इस काल्पनिक घटना के लिए जवाब चुनें।
+Sample case: A provider replied to a fictional complaint, but the dispute remains unresolved. Choose a reply about the escalation.	నమూనా కేసు: ఊహాత్మక ఫిర్యాదుకు సంస్థ సమాధానం ఇచ్చినా వివాదం పరిష్కారం కాలేదు. తదుపరి ఫిర్యాదుకు సమాధానం ఎంచుకోండి.	नमूना मामला: सेवा प्रदाता ने काल्पनिक शिकायत का जवाब दिया, फिर भी विवाद हल नहीं हुआ। आगे भेजी गई शिकायत के लिए जवाब चुनें।
+Refresh practice inbox	సాధన ఇన్‌బాక్స్‌ను నవీకరించండి	अभ्यास इनबॉक्स रीफ़्रेश करें
+No fictional requests yet.	ఇంకా ఊహాత్మక ఫిర్యాదులు లేవు.	अभी कोई काल्पनिक अनुरोध नहीं है।
+Practice request	సాధన ఫిర్యాదు	अभ्यास अनुरोध
+Save practice reply	సాధన సమాధానం భద్రపరచండి	अभ्यास का जवाब सहेजें
+Practice reply saved.	సాధన సమాధానం భద్రపడింది.	अभ्यास का जवाब सहेजा गया।
+Help people understand their response plan, record assistance notes, and keep track of follow-ups.	బాధితులకు తదుపరి చర్యలను వివరించండి, సహాయం వివరాలు నమోదు చేయండి, మళ్లీ సంప్రదించాల్సిన తేదీలను గుర్తుంచుకోండి.	पीड़ितों को अगले कदम समझाएँ, मदद के नोट दर्ज करें और आगे की कार्रवाई का हिसाब रखें।
+bank_demo	బ్యాంకు సాధన పాత్ర	बैंक अभ्यास भूमिका
+cybercrime_demo	సైబర్ క్రైమ్ సాధన పాత్ర	साइबर अपराध अभ्यास भूमिका
+rbi_demo	ఆర్‌బీఐ సాధన పాత్ర	आरबीआई अभ्यास भूमिका
+complaint_submission_recorded	ఫిర్యాదు రసీదు నమోదు అయింది	शिकायत की पावती दर्ज हुई
+complaint_reply_recorded	ఫిర్యాదు సమాధానం నమోదు అయింది	शिकायत का जवाब दर्ज हुआ
+practice_reply_recorded	సాధన సమాధానం నమోదు అయింది	अभ्यास का जवाब दर्ज हुआ
+authority_practice	సంస్థ సాధన	प्राधिकरण अभ्यास
+Enter the date the organization received the complaint.	సంస్థ ఫిర్యాదు అందుకున్న తేదీని ఇవ్వండి.	संस्था को शिकायत मिलने की तारीख दर्ज करें।
+The complaint date must be on or before the reply date.	ఫిర్యాదు తేదీ సమాధానం తేదీతో సమానంగా లేదా అంతకంటే ముందుగా ఉండాలి.	शिकायत की तारीख जवाब की तारीख पर या उससे पहले होनी चाहिए।
+The reference is locked after a reply has been recorded.	సమాధానం నమోదు చేసిన తర్వాత ఫిర్యాదు నంబరు మార్చలేరు.	जवाब दर्ज होने के बाद शिकायत संख्या बदली नहीं जा सकती।
+Record the complaint acknowledgement before adding a reply.	సమాధానం జోడించే ముందు ఫిర్యాదు రసీదు వివరాలు నమోదు చేయండి.	जवाब जोड़ने से पहले शिकायत की पावती दर्ज करें।
+Enter a reply date between the complaint date and today.	ఫిర్యాదు తేదీ నుంచి నేటి వరకు ఉన్న సమాధానం తేదీని ఇవ్వండి.	जवाब की तारीख शिकायत की तारीख से आज के बीच दर्ज करें।
+The new reply cannot predate the last recorded reply.	కొత్త సమాధానం తేదీ గత సమాధానం కంటే ముందు ఉండకూడదు.	नए जवाब की तारीख पिछले दर्ज जवाब से पहले की नहीं हो सकती।
+This practice request is unavailable.	ఈ సాధన ఫిర్యాదు అందుబాటులో లేదు.	यह अभ्यास अनुरोध उपलब्ध नहीं है।
+Use a fictional FINTRACE demo account for an authority role.	సంస్థ సాధన పాత్రలకు ఊహాత్మక FINTRACE ఈమెయిల్ అవసరం.	अभ्यास भूमिकाओं के लिए काल्पनिक FINTRACE ईमेल चाहिए।
+How to block my account or payments	నా ఖాతా లేదా చెల్లింపులను ఎలా నిలిపివేయాలి	अपना खाता या भुगतान कैसे रोकें
+Open your bank’s official app or website, call the number on your card or statement, or visit a branch.	మీ బ్యాంకు అధికారిక యాప్ లేదా వెబ్‌సైట్ తెరవండి. మీ కార్డు లేదా స్టేట్‌మెంట్‌లోని నంబరుకు కాల్ చేయండి లేదా బ్యాంకు శాఖకు వెళ్లండి.	अपने बैंक का आधिकारिक ऐप या वेबसाइट खोलें, कार्ड या स्टेटमेंट पर दिए नंबर पर कॉल करें, या शाखा जाएँ।
+Say: I suspect fraud. Please secure my account now and block the affected card, UPI or online banking access as appropriate.	ఇలా చెప్పండి: మోసం జరిగినట్లు అనుమానం ఉంది. వెంటనే నా ఖాతాను సురక్షితం చేసి, అవసరమైన మేరకు సంబంధిత కార్డు, యూపీఐ లేదా ఆన్‌లైన్ బ్యాంకింగ్‌ను నిలిపివేయండి.	कहें: मुझे धोखाधड़ी का शक है। कृपया अभी मेरा खाता सुरक्षित करें और ज़रूरत के अनुसार संबंधित कार्ड, यूपीआई या ऑनलाइन बैंकिंग बंद करें।
+Ask what was blocked and keep the bank’s complaint reference. Never tell anyone your OTP, PIN, CVV or password.	ఏ సేవను నిలిపారో అడిగి, బ్యాంకు ఫిర్యాదు నంబరును భద్రపరచండి. మీ ఓటీపీ, పిన్, సీవీవీ లేదా పాస్‌వర్డ్ ఎవరికీ చెప్పవద్దు.	पूछें कि कौन-सी सेवा रोकी गई और बैंक की शिकायत संख्या सँभालकर रखें। अपना ओटीपी, पिन, सीवीवी या पासवर्ड किसी को न बताएँ।
+Was more money taken?	ఇంకా డబ్బు కట్ అయ్యిందా?	क्या और पैसे कटे?
+Add each extra debit separately. Include only deductions related to this incident.	ప్రతి అదనపు లావాదేవీని విడిగా నమోదు చేయండి. ఈ ఘటనకు సంబంధించిన వాటినే జోడించండి.	हर अतिरिक्त कटौती अलग से जोड़ें। केवल इसी घटना से जुड़ी कटौतियाँ दर्ज करें।
+Additional deduction {number}	అదనపు లావాదేవీ {number}	अतिरिक्त कटौती {number}
+Additional deductions	అదనంగా కట్ అయిన డబ్బు వివరాలు	अतिरिक्त कटौतियाँ
+Remove deduction {number}	అదనపు లావాదేవీ {number} తీసివేయండి	कटौती {number} हटाएँ
+Add another deduction	మరో అదనపు లావాదేవీని జోడించండి	एक और कटौती जोड़ें
+{amount} on {date} · Reference: {reference}	{date}న {amount} · రిఫరెన్స్: {reference}	{date} को {amount} · संदर्भ संख्या: {reference}
+Report another deduction	మళ్లీ డబ్బు కట్ అయ్యిందని నమోదు చేయండి	दोबारा पैसे कटने की जानकारी दें
+Add this debit to the same FINTRACE case. If you already filed a complaint, contact the bank or reporting channel with its reference and the new debit details.	ఈ లావాదేవీని అదే ఫిన్‌ట్రేస్ కేసుకు జోడించండి. ఇప్పటికే ఫిర్యాదు చేసి ఉంటే, ఫిర్యాదు నంబరు మరియు కొత్త లావాదేవీ వివరాలతో బ్యాంకును లేదా ఫిర్యాదు చేసిన సంస్థను సంప్రదించండి.	इस कटौती को उसी फ़िनट्रेस मामले में जोड़ें। अगर शिकायत पहले दर्ज कर चुके हैं, तो शिकायत संख्या और नई कटौती का विवरण लेकर बैंक या संबंधित शिकायत सेवा से संपर्क करें।
+Save deduction to this case	ఈ కేసుకు లావాదేవీని జోడించండి	इस मामले में कटौती सहेजें
+Deduction added to this case.	ఈ కేసుకు అదనపు లావాదేవీ జోడించబడింది.	कटौती इस मामले में जुड़ गई।
+At first I noticed suspicious activity. I later found the deductions listed below.	మొదట అనుమానాస్పద చర్యను గమనించాను. తర్వాత కింద పేర్కొన్న లావాదేవీల్లో డబ్బు కట్ అయినట్లు గుర్తించాను.	पहले मुझे संदिग्ध गतिविधि दिखी। बाद में मुझे नीचे दी गई कटौतियों का पता चला।
+This deduction has already been saved with different details.	ఈ అదనపు లావాదేవీ వేరే వివరాలతో ఇప్పటికే నమోదైంది.	यह कटौती पहले से अलग विवरण के साथ सहेजी गई है।
+That transaction reference is already on this case.	ఈ లావాదేవీ రిఫరెన్స్ ఇప్పటికే ఈ కేసులో ఉంది.	इस लेनदेन की संदर्भ संख्या पहले से इस मामले में है।
+This case already has 20 additional deductions.	ఈ కేసులో ఇప్పటికే 20 అదనపు లావాదేవీలు ఉన్నాయి.	इस मामले में पहले से 20 अतिरिक्त कटौतियाँ हैं।
+additional_deduction_recorded	అదనపు లావాదేవీ నమోదైంది	अतिरिक्त कटौती दर्ज हुई

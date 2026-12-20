@@ -1,0 +1,78 @@
+train	upi	collect-refund	A caller promised a refund and told me to approve a UPI collect request. Money went out of my bank.
+train	upi	qr-receive	A buyer asked me to scan a payment QR code to receive money. The UPI app showed that I had paid instead.
+train	upi	unknown-vpa	My banking alert lists a UPI transfer to a payment handle that I do not know.
+train	upi	request-contact	The payment app showed a request from someone posing as a family member. I tapped pay and the funds moved.
+train	upi	vpa-typo	I was sent a different UPI ID in a message and paid the wrong person through the payment app.
+train	upi	merchant-double	I paid a shop by scanning its QR code, then a second UPI debit appeared that I had never approved.
+train	upi	fake-upi-support	Someone claiming to be UPI support walked me through a payment in my wallet app.
+train	upi	request-no-loss	I got an unsolicited collect request in my payment app and rejected it before any money left.
+validation	upi	vpa-alert	My bank text mentions an unknown debit to a UPI handle. I did not send the transfer.
+validation	upi	qr-refund-mix	The shop sent me a QR image as a refund. My wallet showed a payment out when I scanned it.
+validation	upi	pay-disguise	A stranger sent a request saying the money was waiting for me in a payment app. I approved it and lost the amount.
+test	upi	payment-refund-demo	Someone sent me a fake refund request and I approved it in my payment app. The balance went down.
+test	upi	debit-recent	My bank statement shows a person-to-person UPI debit I do not recognize.
+test	upi	impersonated-friend	Someone pretending to be a friend sent a collect request over UPI. I noticed the wrong name too late.
+test	upi	payee-redirect	A message replaced the seller's UPI address. The payment went to somebody else.
+test	upi	qr-debit	I thought scanning the merchant's QR would credit my account. The wallet receipt shows a transfer I made.
+test	upi	app-request-denied	I declined an unfamiliar request to pay in my wallet app. I did not lose any money.
+train	card	unknown-statement	An overseas purchase appeared on my credit card statement and I did not make it.
+train	card	pos-repeat	A payment terminal charged my debit card twice at the shop.
+train	card	card-verification	A caller pretended to be my card issuer. Soon afterwards unauthorized card purchases appeared.
+train	card	recurring-charge	I found repeated subscription charges on my credit card for a merchant I have never used.
+train	card	replacement-fee	Someone pressured me to pay for a replacement bank card. The payment turned out to be an unauthorized card charge.
+train	card	online-checkout	I entered debit card details at an online checkout and later noticed a charge from an unfamiliar merchant.
+train	card	contactless	There is a contactless charge on my card even though I never used it that day.
+train	card	attempt-text	A merchant checkout asked for my bank card information. I exited before it charged my card.
+validation	card	card-text	The card issuer sent a purchase alert for a store I never visited.
+validation	card	foreign-invoice	My card bill has a foreign currency charge that I never authorized.
+validation	card	terminal-suspicious	My credit card was used at a payment terminal while I had it at home.
+test	card	subscription-cancel	My credit card keeps getting billed by a subscription merchant after I cancelled it.
+test	card	ecommerce-alert	My issuer sent a notification for an online debit card purchase that I did not make.
+test	card	card-tap	A transaction terminal registered a tap payment against my card that I never approved.
+test	card	duplicate-in-person	I paid once at the counter but the debit card statement shows a second charge.
+test	card	card-phishing-no-loss	A fake expiry alert wanted my credit card details. I closed it before entering anything.
+test	card	card-issuer-id	I see a merchant charge in the card section of my bank app. The actual card has not left my wallet.
+train	loan_app	advance-disbursal	A loan app asked for an upfront processing fee but the loan was never disbursed.
+train	loan_app	contact-permissions	An instant loan app accessed my contacts and threatened to message them unless I paid.
+train	loan_app	unexpected-loan-fee	A lending app debited an unexpected service charge after I applied for a short-term loan.
+train	loan_app	lender-deposit	The lender said I must pay a security deposit first to approve the loan application.
+train	loan_app	false-repayment	A loan app claims I owe repayment even though I never received any loan.
+train	loan_app	application-insurance	An app demanded an insurance charge before it would release my personal loan.
+train	loan_app	repayment-pressure	People from a lending app are harassing me about a repayment that does not match the amount borrowed.
+train	loan_app	application-dropped	I left a borrowing app after it asked for access to my phone contacts and a registration fee.
+validation	loan_app	sanction-payment	An online lender promised to sanction a small loan but required me to transfer a fee first.
+validation	loan_app	loan-fee-phone	A short-term loan application wanted an advance fee in exchange for releasing the funds.
+validation	loan_app	unexplained-repayment	The lending app is sending abusive messages and demanding another loan repayment.
+test	loan_app	credit-upfront	An app promising instant credit demanded money up front. It never gave me the loan.
+test	loan_app	emergency-borrowing	I tried an emergency borrowing app and paid the processing charge. The promised funds never arrived.
+test	loan_app	threatened-contacts	A mobile loan company threatened to call everyone on my contact list unless I transferred more money.
+test	loan_app	release-insurance	The app told me to pay for insurance before the lender would release the personal loan.
+test	loan_app	unauthorized-fee	I see a charge from the lending app despite withdrawing my application to borrow money.
+test	loan_app	suspicious-install	A quick loan app asked for full access to my contacts just to see my borrowing limit. I declined.
+train	investment	guaranteed-stocks	A trading group promised guaranteed stock profits and asked me to deposit money into an investment platform.
+train	investment	withdrawal-tax	I can see a profit in the investment app but it asks for another fee before I can withdraw.
+train	investment	crypto-profit	A group sold me a crypto investment plan and promised high returns every week.
+train	investment	fake-broker	An online broker asked me to fund a trading account, then blocked me from accessing the money.
+train	investment	profit-scheme	Someone promised to double my savings by putting them in an investment scheme.
+train	investment	paid-signals	A private trading club offered investment signals and asked me to send money for a guaranteed return.
+train	investment	shares-message	People invited me to buy shares through their platform and claimed my deposit could not lose value.
+train	investment	unfamiliar-topup	There is a charge funding a trading account on a brokerage app I did not authorize.
+validation	investment	tax-for-payout	A broker says I must pay a tax before I can withdraw profits from my stock account.
+validation	investment	trading-deposit	An investment group requested a deposit and advertised a guaranteed monthly gain.
+validation	investment	stock-disappeared	I paid a person who promised to buy shares for me, and that person disappeared.
+test	investment	fixed-daily-yield	A chat group promised fixed daily profits if I funded a stock trading account.
+test	investment	portfolio-withdraw	The investment platform will not release my portfolio profits unless I send more money.
+test	investment	fake-asset-returns	Someone said I could double my money by buying digital assets in their app.
+test	investment	unapproved-broker-payment	My account shows a transfer to an investment broker I do not use.
+test	investment	high-yield-link	I received a link to a scheme promising unusually high investment returns. I did not pay.
+test	investment	broker-vanished	An advisor took a deposit to trade shares on my behalf and then stopped replying.
+validation	unknown	vague-loss	My account balance went down this morning and I do not know why.
+validation	unknown	plain-contact	I received a message from an unknown person asking me to call them.
+validation	unknown	multiple-possible	I see a payment linked to a trading group and a loan app. I cannot tell which one this report is about.
+validation	unknown	ordinary-transfer	I paid someone last week and want to check whether the money arrived.
+test	unknown	no-context	Someone cheated me and took money. I have no further details yet.
+test	unknown	suspicious-text	An unknown number sent me a message with a link. I did not open it.
+test	unknown	card-or-upi	My bank shows both a card charge and a UPI transfer. I cannot tell which is the incident.
+test	unknown	investment-or-lender	The same app advertises trading profits and quick loans. I have not identified the source of the charge.
+test	unknown	account-warning	I got a warning about my account, but it did not mention a purchase or a transfer.
+test	unknown	refund-without-method	A seller offered a refund after a cancellation, but I do not know how it was supposed to arrive.

@@ -1,0 +1,2 @@
+# Only required to retrain the bundled fraud-type classifier.
+scikit-learn==1.8.0
